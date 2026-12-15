@@ -35,192 +35,213 @@
 
 </head>
 <style>
-        /* Estilos para el submenú */
-        .nav-item {
-            position: relative;
-        }
-
-        .submenu {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
-            background-color: #082465; /* Color de fondo transparente */
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Efecto de sombra */
-            z-index: 1;
-            width: 200px; /* Ajusta el ancho del submenú según tus necesidades */
-            border: 0px solid transparent; /* Borde transparente */
-        }
-
-        .nav-item:hover .submenu {
-            display: block;
-        }
-
-        .submenu-item {
-            padding: 9px;
-            text-decoration: none;
-			font-family: 'Poppins', sans-serif; /* Esto aumento  */
-            color: #f8f7f7; /* Color del texto */
-            display: block;
-            border-bottom: 3px solid rgba(0, 0, 0, 0.062); /* Línea transparente entre elementos */
-        }
-
-        .submenu-item:last-child {
-            border-bottom: 2px solid rgba(0, 0, 0, 0.1); /* Línea más gruesa en el último elemento */
-        }
-
-        .submenu-item:hover {
-            background-color: #f5a425; 
-        }
-			 
-	/* Estilos del menú hamburguesa */
-.menu-hamburguesa {
-	
-  position: absolute;
-  top: 40px;
-  left: 50px;
-  cursor: pointer;
-  z-index: 1000;
-	
-}
-.submenuh1 {
-  display: none;
-	
-         font-family: 'Poppins', sans-serif;
-            top: 100%;
-            left: 0;
-           
-	background-color: rgba(8, 36, 101, 0.5); /* 0.5 es el valor de transparencia (0 = totalmente transparente, 1 = totalmente opaco) */
-	border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Efecto de sombra */
-            z-index: 999;
-            width: 200px; /* Ajusta el ancho del submenú según tus necesidades */
-            border: 0px solid transparent; /* Borde transparente */
-	
-        
-}
-	
-	
-       
-.submenu-visible {
-  display: block;
-}
-	
-	
- .submenuh1 li:hover {
-    background-color: #f5a425; /* Color de fondo al pasar el ratón */
-	 
-	 
-    
-}
-	
-.barra {
-	
-  width: 35px;
-  height: 3px;
-  background-color: white;
-  margin: 6px 0;
-	border-radius: 3px;
-  transition: 0.4s;
-	
-}
-
-/* Estilos del menú vertical */
-.menuver1 {
-  display: none; /* Ocultar el menú por defecto */
-  position: static;
-  top: 0;
-  right: 0;
-  background-color: rgba(0, 0, 0, 0.5); /* Fondo semi-transparente */
-  width: 200px; /* Ancho del menú */
-  height: 100%;
-  padding: 20px;
-  box-sizing: border-box;
-  color: yellow; /* Color de las letras */
-}
-
-.menuver1 ul {
-  list-style: none;
-  padding: 0;
-}
-
-.menuver1 ul li {
-  margin-bottom: 10px;
-  position: relative; /* Agregado */
-}
-
-.menuver1 ul li a {
-  color: #F4F4F0;/* Color de los enlaces #fec913*/
-  
-}
-	
-
-/* Estilos del submenú hamburguesa */
-.submenu-hamburguesa {
-  display: none; /* Ocultar el submenú por defecto */
-  background-color: rgba(0, 0, 0, 0.5); /* Fondo semi-transparente */
-  padding: 20px;
-  box-sizing: border-box;
-  color: #f5a425; /* Color de las letras */
-}
-
-.submenu-hamburguesa ul {
-  list-style: none;
-  padding: 0;
-}
-
-.submenu-hamburguesa ul li {
-  margin-bottom: 10px;
-  position: relative; /* Agregado */
-}
-
-
-
-
-
-
-
-/* Mostrar el menú en dispositivos móviles */
-@media only screen and (max-width: 600px) {
-  .menuver1 {
-    position: fixed;
-    width: 100%;
-    background-color: rgba(0, 0, 0, 0.5);
-    top: 0;
-    left: 0;
-    z-index: 999;
+  /* Estilos para el submenú */
+  .nav-item {
+    position: relative;
   }
 
-  .submenu-hamburguesa {
-    position: top;
+  .submenu {
     display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #082465;
+    /* Color de fondo transparente */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Efecto de sombra */
+    z-index: 1;
+    width: 200px;
+    /* Ajusta el ancho del submenú según tus necesidades */
+    border: 0px solid transparent;
+    /* Borde transparente */
   }
 
-  .menuver1.mostrar {
+  .nav-item:hover .submenu {
     display: block;
   }
-	
-	
-	
 
-  .barra:nth-child(1).cruz {
-    transform: rotate(-45deg) translate(-5px, 6px);
+  .submenu-item {
+    padding: 9px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    /* Esto aumento  */
+    color: #f8f7f7;
+    /* Color del texto */
+    display: block;
+    border-bottom: 3px solid rgba(0, 0, 0, 0.062);
+    /* Línea transparente entre elementos */
   }
 
-  .barra:nth-child(2).cruz {
-    opacity: 0;
+  .submenu-item:last-child {
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    /* Línea más gruesa en el último elemento */
   }
 
-  .barra:nth-child(3).cruz {
-    transform: rotate(45deg) translate(-5px, -6px);
+  .submenu-item:hover {
+    background-color: #f5a425;
   }
-}
-	
 
-			  
-    </style>
-	   
-	   
+  /* Estilos del menú hamburguesa */
+  .menu-hamburguesa {
+
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    cursor: pointer;
+    z-index: 1000;
+
+  }
+
+  .submenuh1 {
+    display: none;
+
+    font-family: 'Poppins', sans-serif;
+    top: 100%;
+    left: 0;
+
+    background-color: rgba(8, 36, 101, 0.5);
+    /* 0.5 es el valor de transparencia (0 = totalmente transparente, 1 = totalmente opaco) */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Efecto de sombra */
+    z-index: 999;
+    width: 200px;
+    /* Ajusta el ancho del submenú según tus necesidades */
+    border: 0px solid transparent;
+    /* Borde transparente */
+
+
+  }
+
+
+
+  .submenu-visible {
+    display: block;
+  }
+
+
+  .submenuh1 li:hover {
+    background-color: #f5a425;
+    /* Color de fondo al pasar el ratón */
+
+
+
+  }
+
+  .barra {
+
+    width: 35px;
+    height: 3px;
+    background-color: white;
+    margin: 6px 0;
+    border-radius: 3px;
+    transition: 0.4s;
+
+  }
+
+  /* Estilos del menú vertical */
+  .menuver1 {
+    display: none;
+    /* Ocultar el menú por defecto */
+    position: static;
+    top: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo semi-transparente */
+    width: 200px;
+    /* Ancho del menú */
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    color: yellow;
+    /* Color de las letras */
+  }
+
+  .menuver1 ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .menuver1 ul li {
+    margin-bottom: 10px;
+    position: relative;
+    /* Agregado */
+  }
+
+  .menuver1 ul li a {
+    color: #F4F4F0;
+    /* Color de los enlaces #fec913*/
+
+  }
+
+
+  /* Estilos del submenú hamburguesa */
+  .submenu-hamburguesa {
+    display: none;
+    /* Ocultar el submenú por defecto */
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo semi-transparente */
+    padding: 20px;
+    box-sizing: border-box;
+    color: #f5a425;
+    /* Color de las letras */
+  }
+
+  .submenu-hamburguesa ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .submenu-hamburguesa ul li {
+    margin-bottom: 10px;
+    position: relative;
+    /* Agregado */
+  }
+
+
+
+
+
+
+
+  /* Mostrar el menú en dispositivos móviles */
+  @media only screen and (max-width: 600px) {
+    .menuver1 {
+      position: fixed;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      top: 0;
+      left: 0;
+      z-index: 999;
+    }
+
+    .submenu-hamburguesa {
+      position: top;
+      display: none;
+    }
+
+    .menuver1.mostrar {
+      display: block;
+    }
+
+
+
+
+    .barra:nth-child(1).cruz {
+      transform: rotate(-45deg) translate(-5px, 6px);
+    }
+
+    .barra:nth-child(2).cruz {
+      opacity: 0;
+    }
+
+    .barra:nth-child(3).cruz {
+      transform: rotate(45deg) translate(-5px, -6px);
+    }
+  }
+</style>
+
+
 <body>
   <div class="top_container">
     <!-- header section strats -->
@@ -230,72 +251,57 @@
           <a class="navbar-brand" href="index.html">
             <img src="images/logo12.png" alt="">
             <span>
-            Unidad Educativa Otavalo </span>
+              Unidad Educativa Otavalo </span>
           </a>
-         
-         			<div class="menu-hamburguesa" onclick="mostrarMenu()">
-  <div class="barra"></div>
-  <div class="barra"></div>
-  <div class="barra"></div>
-</div>
 
-<div class="menuver1" id="menuver1">
-  <ul>
-    <li><a href="index.html">INICIO</a></li>
-    <li><a href="#" onclick="mostrarSubmenu(event)">QUIÉNES SOMOS</a>
-      <div class="submenuh1">
-        <ul>
-          <li><a href="promisional.html">Propósito</a></li>
-          <li><a href="operativo.html">Objetivos</a></li>
-			<li><a href="valores.html">Valores</a></li>
-			<li><a href="simbolos.html">Símbolos</a></li>
-			<li><a href="permisos.html">Acuerdos</a></li>
-        </ul>
-      </div>
-    </li>
-     <li><a href="#" onclick="mostrarSubmenu(event)">OEFERTA ACADÉMICA</a>
-	   <div class="submenuh1">
-        <ul>
-          <li><a href="inicial.html">Educación Inicial</a></li>
-          <li><a href="egb.html">Educación General Básica</a></li>
-          <li><a href="bciencias.html">Bachillerato en Ciencias</a></li>
-			<li><a href="btecnico.html">Bachillerato Técnico</a></li>
-        </ul>
-      </div>
-     <li><a href="#" onclick="mostrarSubmenu(event)">SERVICIOS</a>
-	   <div class="submenuh1">
-        <ul>
-          <li><a href="dece.html">DECE</a></li>
-            <li><a href="laboratorios.html">Laboratorios</a></li>
-			<li><a href="talleres.html">Talleres</a></li>
-			<li><a href="bastoneras.html">Bastoneras y Danza</a></li>
-			<li><a href="bandaueo.html">Banda UEO</a></li>
-        </ul>
-      </div>
-	  <li><a href="#" onclick="mostrarSubmenu(event)"></a>
-	   <div class="submenuh1">
-        
-      </div>
-  </ul>
-</div>
+          <div class="menu-hamburguesa" onclick="mostrarMenu()">
+            <div class="barra"></div>
+            <div class="barra"></div>
+            <div class="barra"></div>
+          </div>
 
-<script>
-function mostrarMenu() {
-  var menu = document.getElementById("menuver1");
-  var barras = document.querySelectorAll(".barra");
-  
-  menu.classList.toggle("mostrar");
-  barras.forEach(barra => {
-    barra.classList.toggle("cruz");
-  });
-}
+          <div class="menuver1" id="menuver1">
+            <ul>
+              <li><a href="index.html">INICIO</a></li>
+              <li><a href="#" onclick="mostrarSubmenu(event)">QUIÉNES SOMOS</a>
+                <div class="submenuh1">
+                  <ul>
+                    <li><a href="promisional.html">Propósito</a></li>
+                    <li><a href="operativo.html">Objetivos</a></li>
+                    <li><a href="valores.html">Valores</a></li>
+                    <li><a href="simbolos.html">Símbolos</a></li>
+                    <li><a href="permisos.html">Acuerdos</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li><a href="#" onclick="mostrarSubmenu(event)">OEFERTA ACADÉMICA</a>
+                <div class="submenuh1">
+                  <ul>
+                    <li><a href="inicial.html">Educación Inicial</a></li>
+                    <li><a href="egb.html">Educación General Básica</a></li>
+                    <li><a href="bciencias.html">Bachillerato en Ciencias</a></li>
+                    <li><a href="btecnico.html">Bachillerato Técnico</a></li>
+                  </ul>
+                </div>
+              <li><a href="#" onclick="mostrarSubmenu(event)">SERVICIOS</a>
+                <div class="submenuh1">
+                  <ul>
+                    <li><a href="dece.html">DECE</a></li>
+                    <li><a href="laboratorios.html">Laboratorios</a></li>
+                    <li><a href="talleres.html">Talleres</a></li>
+                    <li><a href="bastoneras.html">Bastoneras y Danza</a></li>
+                    <li><a href="bandaueo.html">Banda UEO</a></li>
+                  </ul>
+                </div>
+              <li><a href="#" onclick="mostrarSubmenu(event)"></a>
+                <div class="submenuh1">
 
-function mostrarSubmenu(event) {
-  event.preventDefault(); // Evitar que el enlace se siga al hacer clic
-  var submenu = event.target.nextElementSibling; // Obtener el submenu del elemento clicado
-  submenu.classList.toggle("submenu-visible"); // Alternar la visibilidad del submenu
-}
-</script>			
+                </div>
+            </ul>
+          </div>
+
+          //SCRIPT CREADO EN JS
+          <script src="js/menu.js"></script>
 
 
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
@@ -303,47 +309,47 @@ function mostrarSubmenu(event) {
               <ul class="navbar-nav  ">
                 <li class="nav-item active">
                   <a class="nav-link" href="index.html">QUIÉNES SOMOS&nbsp; <span class="sr-only">(current)</span></a>
-				  <div class="submenu">
-				 <a class="submenu-item" href="promisional.html">Propósito</a>
-                 <a class="submenu-item" href="operativo.html">Objetivos</a>
-				<a class="submenu-item" href="valores.html">Valores</a>
-				<a class="submenu-item" href="simbolos.html">Símbolos</a>
-				<a class="submenu-item" href="permisos.html">Acuerdos</a>
-			</div>
+                  <div class="submenu">
+                    <a class="submenu-item" href="promisional.html">Propósito</a>
+                    <a class="submenu-item" href="operativo.html">Objetivos</a>
+                    <a class="submenu-item" href="valores.html">Valores</a>
+                    <a class="submenu-item" href="simbolos.html">Símbolos</a>
+                    <a class="submenu-item" href="permisos.html">Acuerdos</a>
+                  </div>
                 </li>
-                         
-				  
-                
+
+
+
                 <li class="nav-item ">
                   <a class="nav-link" href=""> Oferta académica </a>
-					
-				<div class="submenu">
-				<a class="submenu-item" href="inicial.html">Educación Inicial</a>
-                <a class="submenu-item" href="egb.html">Educación General Básica</a>
-                <a class="submenu-item" href="bciencias.html">Bachillerato en Ciencias</a>
-                <a class="submenu-item" href="btecnico.html">Bachillerato Técnico</a>
-			</div>
+
+                  <div class="submenu">
+                    <a class="submenu-item" href="inicial.html">Educación Inicial</a>
+                    <a class="submenu-item" href="egb.html">Educación General Básica</a>
+                    <a class="submenu-item" href="bciencias.html">Bachillerato en Ciencias</a>
+                    <a class="submenu-item" href="btecnico.html">Bachillerato Técnico</a>
+                  </div>
                 </li>
 
                 <li class="nav-item">
                 </li>
-				   <li class="nav-item">
-                                 <a class="nav-link" href="#">SERVICIOS&nbsp; </a>
-				     <div class="submenu">
-				<a class="submenu-item" href="dece.html">DECE</a>
-                <a class="submenu-item" href="laboratorios.html">Laboratorios</a>
-				<a class="submenu-item" href="talleres.html">Talleres</a>
-				<a class="submenu-item" href="bastoneras.html">Grupo de Bastoneras</a>
-			    <a class="submenu-item" href="bandaueo.html">Banda de Paz</a>
-            </div>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">SERVICIOS&nbsp; </a>
+                  <div class="submenu">
+                    <a class="submenu-item" href="dece.html">DECE</a>
+                    <a class="submenu-item" href="laboratorios.html">Laboratorios</a>
+                    <a class="submenu-item" href="talleres.html">Talleres</a>
+                    <a class="submenu-item" href="bastoneras.html">Grupo de Bastoneras</a>
+                    <a class="submenu-item" href="bandaueo.html">Banda de Paz</a>
+                  </div>
 
                 <li class="nav-item">
                 </li>
-				  
+
             </div>
-            
-           
-</nav>
+
+
+        </nav>
       </div>
     </header>
     <section class="hero_section ">
@@ -356,14 +362,14 @@ function mostrarSubmenu(event) {
             UE OTAVALO
           </h1>
           <p>
-            
 
-&nbsp; </p>
+
+            &nbsp; </p>
           <div class="hero_btn-continer">
             <a href="" class="call_to-btn btn_white-border">
               <span>
                 Contáctanos
-            </span>
+              </span>
             </a>
           </div>
         </div>
@@ -374,41 +380,65 @@ function mostrarSubmenu(event) {
         </div>
       </div>
     </section>
-</div>
+  </div>
   <!-- end header section -->
 
   <!-- about section -->
   <section class="about_section layout_padding">
     <div class="container">
       <h2 class="main-heading ">
-       Bachillerato en Ciencias
+        Bachillerato en Ciencias
       </h2>
-      <p class="text-justify"> El Bachillerato en Ciencias es un nivel educativo que prepara a los estudiantes para ingresar a la educación superior con una base sólida en ciencias naturales, matemáticas y tecnología. Este programa educativo se encuentra dentro del sistema de educación secundaria y es fundamental en la formación académica de los estudiantes ecuatorianos. El Bachillerato en Ciencias ofrece una amplia gama de asignaturas, incluyendo matemáticas, física, química, biología, tecnología, y otras disciplinas relacionadas. Estas materias proporcionan a los estudiantes una comprensión profunda de los principios científicos y la capacidad de aplicarlos en situaciones prácticas. Uno de los objetivos principales del Bachillerato en Ciencias es desarrollar habilidades de pensamiento crítico, resolución de problemas y experimentación. Los estudiantes no solo adquieren conocimientos teóricos, sino que también aprenden a realizar investigaciones, experimentos y análisis de datos. </p>
-      <p class="text-justify">El currículo del Bachillerato en Ciencias  se actualiza regularmente para adaptarse a los avances científicos y tecnológicos, así como a las necesidades del mercado laboral. Se fomenta la incorporación de prácticas innovadoras y metodologías activas de aprendizaje para mejorar la experiencia educativa de los estudiantes. Al completar el Bachillerato en Ciencias, los estudiantes están preparados para continuar sus estudios en instituciones de educación superior, donde pueden optar por carreras en áreas como ingeniería, medicina, ciencias de la computación, biotecnología, entre otras. Además, aquellos que opten por ingresar al mundo laboral directamente después de graduarse, poseen una base sólida para desempeñarse en sectores relacionados con la ciencia y la tecnología. En resumen, el Bachillerato en Ciencias en Ecuador juega un papel fundamental en la formación de profesionales en áreas científicas y tecnológicas, contribuyendo al desarrollo social, económico y tecnológico del país.</p>
-<p class="text-justify">En la Unidad Educativa Otavalo, ofrecemos el Bachillerato en Ciencias como parte de nuestra oferta educativa integral. Nuestro programa se destaca por brindar una sólida formación en áreas como matemáticas, física, química, biología y tecnología, preparando a nuestros estudiantes para enfrentar con éxito los desafíos del mundo científico actual. Con un enfoque centrado en el desarrollo de habilidades prácticas y teóricas, nuestros estudiantes adquieren las herramientas necesarias para continuar sus estudios en instituciones de educación superior o ingresar directamente al mercado laboral en campos relacionados con la ciencia y la tecnología.</p>
-<p class="text-center">&nbsp;</p>
-<div class="about_img-box ">
-      <img src="images/imgb3.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+      <p class="text-justify"> El Bachillerato en Ciencias es un nivel educativo que prepara a los estudiantes para
+        ingresar a la educación superior con una base sólida en ciencias naturales, matemáticas y tecnología. Este
+        programa educativo se encuentra dentro del sistema de educación secundaria y es fundamental en la formación
+        académica de los estudiantes ecuatorianos. El Bachillerato en Ciencias ofrece una amplia gama de asignaturas,
+        incluyendo matemáticas, física, química, biología, tecnología, y otras disciplinas relacionadas. Estas materias
+        proporcionan a los estudiantes una comprensión profunda de los principios científicos y la capacidad de
+        aplicarlos en situaciones prácticas. Uno de los objetivos principales del Bachillerato en Ciencias es
+        desarrollar habilidades de pensamiento crítico, resolución de problemas y experimentación. Los estudiantes no
+        solo adquieren conocimientos teóricos, sino que también aprenden a realizar investigaciones, experimentos y
+        análisis de datos. </p>
+      <p class="text-justify">El currículo del Bachillerato en Ciencias se actualiza regularmente para adaptarse a los
+        avances científicos y tecnológicos, así como a las necesidades del mercado laboral. Se fomenta la incorporación
+        de prácticas innovadoras y metodologías activas de aprendizaje para mejorar la experiencia educativa de los
+        estudiantes. Al completar el Bachillerato en Ciencias, los estudiantes están preparados para continuar sus
+        estudios en instituciones de educación superior, donde pueden optar por carreras en áreas como ingeniería,
+        medicina, ciencias de la computación, biotecnología, entre otras. Además, aquellos que opten por ingresar al
+        mundo laboral directamente después de graduarse, poseen una base sólida para desempeñarse en sectores
+        relacionados con la ciencia y la tecnología. En resumen, el Bachillerato en Ciencias en Ecuador juega un papel
+        fundamental en la formación de profesionales en áreas científicas y tecnológicas, contribuyendo al desarrollo
+        social, económico y tecnológico del país.</p>
+      <p class="text-justify">En la Unidad Educativa Otavalo, ofrecemos el Bachillerato en Ciencias como parte de
+        nuestra oferta educativa integral. Nuestro programa se destaca por brindar una sólida formación en áreas como
+        matemáticas, física, química, biología y tecnología, preparando a nuestros estudiantes para enfrentar con éxito
+        los desafíos del mundo científico actual. Con un enfoque centrado en el desarrollo de habilidades prácticas y
+        teóricas, nuestros estudiantes adquieren las herramientas necesarias para continuar sus estudios en
+        instituciones de educación superior o ingresar directamente al mercado laboral en campos relacionados con la
+        ciencia y la tecnología.</p>
+      <p class="text-center">&nbsp;</p>
+      <div class="about_img-box ">
+        <img src="images/imgb3.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
       </div>
-      
+
     </div>
   </section>
 
-<!-- about section -->
+  <!-- about section -->
 
   <!-- teacher section -->
-  
-<!-- teacher section -->
+
+  <!-- teacher section -->
 
   <!-- vehicle section -->
-  
+
 
 
   <!-- client section -->
 
   <!-- contact section -->
 
- 
+
 
   <!-- end contact section -->
 
@@ -428,7 +458,7 @@ function mostrarSubmenu(event) {
                 Admisiones
               </h3>
               <p class="mt-3 mb-4">
-              Se realizán según cronograma del MinEduc en su aplicación, y/o en el Distrito 10D02 Educación. </p>
+                Se realizán según cronograma del MinEduc en su aplicación, y/o en el Distrito 10D02 Educación. </p>
               <div class="">
                 <a href="" class="admission_btn btn_on-hover">
                   Leer más...
@@ -454,7 +484,7 @@ function mostrarSubmenu(event) {
   <section class="landing_section layout_padding">
     <div class="container">
       <h2 class="main-heading">
-      UE Otavalo </h2>
+        UE Otavalo </h2>
       <h2 class="main-heading number_heading">
         Ciencia y Trabajo
 
@@ -474,7 +504,7 @@ function mostrarSubmenu(event) {
   <!-- footer section -->
   <section class="container-fluid footer_section">
     <p>
-    COPYRIGHT 2025 UNIDAD EDUCATIVA OTAVALO</p>
+      COPYRIGHT 2025 UNIDAD EDUCATIVA OTAVALO</p>
   </section>
   <!-- footer section -->
 

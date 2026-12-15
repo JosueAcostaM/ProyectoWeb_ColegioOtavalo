@@ -36,247 +36,267 @@
   <link rel="stylesheet" href="css/css-circular-prog-bar.css">
 
   <link rel="stylesheet" href="styleI2.css">
-	
-	
-	
-	
+
+
+
+
 </head>
 <style>
-        /* Realizado por Ruiz Nogales Rocío Guadalupe */
-        .nav-item {
-            position: relative;
-        }
-
-     .submenu {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
-            background-color: #121b2f; /* #082465 Color de fondo transparente */
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Efecto de sombra */
-            z-index: 1;
-            width: 195px; /* Ajusta el ancho del submenú según tus necesidades 200PX */
-            border: #f5a425 px solid transparent; /* Borde transparente */
-        }
-
-        .nav-item:hover .submenu {
-            display: block;
-        }
-
-        .submenu-item {
-            padding: 9px;
-            text-decoration: none;
-			font-family: 'Montserrat', sans-serif;
-            color: #f8f7f7; /* Color del texto */
-            display: block;
-            border-bottom: 3px solid rgba(0, 0, 0, 0.062); /* Línea transparente entre elementos */
-        }
-
-        .submenu-item:last-child {
-            border-bottom: 2px solid rgba(0, 0, 0, 0.1); /* Línea más gruesa en el último elemento */
-        }
-
-        .submenu-item:hover {
-            background-color: #f5a425; /*#fec913  #f0f0f0Color de fondo al pasar el ratón */
-        }	
-	
-	
-	
-
-/* Unidad Educativa Otavalo*/
-.menu-hamburguesa {
-	
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  cursor: pointer;
-  z-index: 1000;
-}
-.submenuh1 {
-  display: none;
-	
-         font-family: 'Montserrat', sans-serif;
-            top: 100%;
-            left: 0;
-           
-	background-color: rgba(8, 36, 101, 0.5); 
-	border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
-            z-index: 999;
-            width: 200px; /* Ajusta el ancho del submenú según tus necesidades */
-            border: 0px solid transparent; 
-	
-        
-}
-	
-	
-       
-.submenu-visible {
-  display: block;
-}
-	
-	
- .submenuh1 li:hover {
-    background-color: #f5a425; /* Color de fondo al pasar el ratón */
-	 
-	 
-    
-}
-	
-.barra {
-	
-  width: 35px;
-  height: 2px;
-  background-color: white;
-  margin: 6px 0;
-  transition: 0.4s;
-}
-
-/* Estilos del menú vertical */
-.menuver1 {
-  display: none; /* Ocultar el menú por defecto */
-  position: static;
-  top: 0;
-  right: 0;
-  background-color: rgba(0, 0, 0, 0.5); /* Fondo semi-transparente */
-  width: 200px; /* Ancho del menú */
-  height: 100%;
-  padding: 20px;
-  box-sizing: border-box;
-  color: yellow; /* Color de las letras */
-}
-
-.menuver1 ul {
-  list-style: none;
-  padding: 0;
-}
-
-.menuver1 ul li {
-  margin-bottom: 10px;
-  position: relative; /* Agregado */
-}
-
-.menuver1 ul li a {
-  color: #F4F4F0;/* Color de los enlaces #fec913*/
-  
-}
-	
-
-/* Estilos del submenú ok */
-.submenu-hamburguesa {
-  display: none; /* Ocultar el submenú por defecto */
-  background-color: rgba(0, 0, 0, 0.5); /* Fondo semi-transparente */
-  padding: 20px;
-  box-sizing: border-box;
-  color: yellow; /* Color de las letras */
-}
-
-.submenu-hamburguesa ul {
-  list-style: none;
-  padding: 0;
-}
-
-.submenu-hamburguesa ul li {
-  margin-bottom: 10px;
-  position: relative; /* Agregado */
-}
-
-
-
-
-
-
-
-/* Mostrar el menú en dispositivos móviles */
-@media only screen and (max-width: 600px) {
-  .menuver1 {
-    position: fixed;
-    width: 100%;
-    background-color: rgba(0, 0, 0, 0.5);
-    top: 0;
-    left: 0;
-    z-index: 999;
+  /* Realizado por Ruiz Nogales Rocío Guadalupe */
+  .nav-item {
+    position: relative;
   }
 
-  .submenu-hamburguesa {
-    position: top;
+  .submenu {
     display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #121b2f;
+    /* #082465 Color de fondo transparente */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Efecto de sombra */
+    z-index: 1;
+    width: 195px;
+    /* Ajusta el ancho del submenú según tus necesidades 200PX */
+    border: #f5a425 px solid transparent;
+    /* Borde transparente */
   }
 
-  .menuver1.mostrar {
+  .nav-item:hover .submenu {
     display: block;
   }
-	
-	
-	
 
-  .barra:nth-child(1).cruz {
-    transform: rotate(-45deg) translate(-5px, 6px);
+  .submenu-item {
+    padding: 9px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    color: #f8f7f7;
+    /* Color del texto */
+    display: block;
+    border-bottom: 3px solid rgba(0, 0, 0, 0.062);
+    /* Línea transparente entre elementos */
   }
 
-  .barra:nth-child(2).cruz {
-    opacity: 0;
+  .submenu-item:last-child {
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    /* Línea más gruesa en el último elemento */
   }
 
-  .barra:nth-child(3).cruz {
-    transform: rotate(45deg) translate(-5px, -6px);
+  .submenu-item:hover {
+    background-color: #f5a425;
+    /*#fec913  #f0f0f0Color de fondo al pasar el ratón */
   }
-}
-	
 
-	
-    </style>
-	
-	
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
-	   
+
+
+
+  /* Unidad Educativa Otavalo*/
+  .menu-hamburguesa {
+
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 1000;
+  }
+
+  .submenuh1 {
+    display: none;
+
+    font-family: 'Montserrat', sans-serif;
+    top: 100%;
+    left: 0;
+
+    background-color: rgba(8, 36, 101, 0.5);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+    width: 200px;
+    /* Ajusta el ancho del submenú según tus necesidades */
+    border: 0px solid transparent;
+
+
+  }
+
+
+
+  .submenu-visible {
+    display: block;
+  }
+
+
+  .submenuh1 li:hover {
+    background-color: #f5a425;
+    /* Color de fondo al pasar el ratón */
+
+
+
+  }
+
+  .barra {
+
+    width: 35px;
+    height: 2px;
+    background-color: white;
+    margin: 6px 0;
+    transition: 0.4s;
+  }
+
+  /* Estilos del menú vertical */
+  .menuver1 {
+    display: none;
+    /* Ocultar el menú por defecto */
+    position: static;
+    top: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo semi-transparente */
+    width: 200px;
+    /* Ancho del menú */
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    color: yellow;
+    /* Color de las letras */
+  }
+
+  .menuver1 ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .menuver1 ul li {
+    margin-bottom: 10px;
+    position: relative;
+    /* Agregado */
+  }
+
+  .menuver1 ul li a {
+    color: #F4F4F0;
+    /* Color de los enlaces #fec913*/
+
+  }
+
+
+  /* Estilos del submenú ok */
+  .submenu-hamburguesa {
+    display: none;
+    /* Ocultar el submenú por defecto */
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo semi-transparente */
+    padding: 20px;
+    box-sizing: border-box;
+    color: yellow;
+    /* Color de las letras */
+  }
+
+  .submenu-hamburguesa ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .submenu-hamburguesa ul li {
+    margin-bottom: 10px;
+    position: relative;
+    /* Agregado */
+  }
+
+
+
+
+
+
+
+  /* Mostrar el menú en dispositivos móviles */
+  @media only screen and (max-width: 600px) {
+    .menuver1 {
+      position: fixed;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      top: 0;
+      left: 0;
+      z-index: 999;
+    }
+
+    .submenu-hamburguesa {
+      position: top;
+      display: none;
+    }
+
+    .menuver1.mostrar {
+      display: block;
+    }
+
+
+
+
+    .barra:nth-child(1).cruz {
+      transform: rotate(-45deg) translate(-5px, 6px);
+    }
+
+    .barra:nth-child(2).cruz {
+      opacity: 0;
+    }
+
+    .barra:nth-child(3).cruz {
+      transform: rotate(45deg) translate(-5px, -6px);
+    }
+  }
+</style>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+
 <body>
-		
-	
-<nav class="navbar navbar-expand-lg navbar-light" style="background: #121b2f;">
 
-  
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="" aria-controls="" aria-expanded="false" aria-label="">
-    <span class="navbar-toggler-icon"></span>
-  </button>
-<div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
-  <ul class="navbar-nav">
-    <li class="nav-item active">
-      <a class="nav-link" href="#"><span class="sr-only">(current)</span></a>
-    </li>
-	  <a class="navbar-brand " href="#"></a>
-    <li class="nav-item">
-      <a class="nav-link" href="#"></a>
-    </li>
-	  <a class="navbar-brand " href="#"style="color: #E1E1E1;">UEO</a>
-    <li class="nav-item">
-      <a class="nav-link" href="#"></a>
-    </li>
-    <li class="nav-item">
-     <a class="nav-link" href="https://ueotavalo.edu.ec/grados2026/moodle/" style="color: #E1E1E1;">EVA</a>
 
-    </li>
-	  <li class="nav-item">
-      <a class="nav-link" href="#" style="color: #E1E1E1;">MAIL</a>
-    </li>
-	  <li class="nav-item">
-      <a class="nav-link" href="https://ueotavalo.app.acasoft-next.com"style="color: #E1E1E1;">SISTEMA ACADÉMICO</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="#"style="color: #E1E1E1;">DIRECTORIO</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="#" tabindex="-1" aria="true" style="color: #E1E1E1;">EX ALUMNOS</a>
-    </li>
-  </ul>
-</div>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background: #121b2f;">
 
-</nav>
 
-	
-	<div class="top_container">
-		
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="" aria-controls=""
+      aria-expanded="false" aria-label="">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+      <ul class="navbar-nav">
+        <li class="nav-item active">
+          <a class="nav-link" href="#"><span class="sr-only">(current)</span></a>
+        </li>
+        <a class="navbar-brand " href="#"></a>
+        <li class="nav-item">
+          <a class="nav-link" href="#"></a>
+        </li>
+        <a class="navbar-brand " href="#" style="color: #E1E1E1;">UEO</a>
+        <li class="nav-item">
+          <a class="nav-link" href="#"></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://ueotavalo.edu.ec/grados2026/moodle/" style="color: #E1E1E1;">EVA</a>
+
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" style="color: #E1E1E1;">MAIL</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://ueotavalo.app.acasoft-next.com" style="color: #E1E1E1;">SISTEMA
+            ACADÉMICO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" style="color: #E1E1E1;">DIRECTORIO</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" tabindex="-1" aria="true" style="color: #E1E1E1;">EX ALUMNOS</a>
+        </li>
+      </ul>
+    </div>
+
+  </nav>
+
+
+  <div class="top_container">
+
     <!-- header section strats -->
     <header class="header_section">
       <div class="container">
@@ -287,663 +307,721 @@
               Unidad Educativa Otavalo
             </span>
           </a>
-			
-<div class="menu-hamburguesa" onclick="mostrarMenu()">
-  <div class="barra"></div>
-  <div class="barra"></div>
-  <div class="barra"></div>
-</div>
 
-<div class="menuver1" id="menuver1">
-  <ul>
-    <li><a href="index.html">INICIO</a></li>
-    <li><a href="#" onclick="mostrarSubmenu(event)">QUIÉNES SOMOS</a>
-      <div class="submenuh1">
-        <ul>
-          <li><a href="estrategico.html">PROPÓSITO</a></li>
-          <li><a href="operativo.html">OBJETIVOS</a></li>
-			<li><a href="valores.html">VALORES</a></li>
-			<li><a href="simbolos.html">SÍMBOLOS</a></li>
-			<li><a href="permisos.html">ACUERDOS</a></li>
-        </ul>
-      </div>
-    </li>
-     <li><a href="oferta.html" onclick="mostrarSubmenu(event)">OFERTA ACADÉMICA</a>
-	   <div class="submenuh1">
-        <ul>
-          <li><a href="inicial.html">INICIAL</a></li>
-          <li><a href="egb.html">EDUCACIÓN BÁSICA</a></li>
-          <li><a href="bciencias.html">BACHILLERATO EN CIENCIAS</a></li>
-			<li><a href="btecnico.html">BACHILLERATO TÉCNICO</a></li>
-        </ul>
-      </div>
-     <li><a href="#" onclick="mostrarSubmenu(event)">SERVICIOS</a>
-	   <div class="submenuh1">
-        <ul>
-          <li><a href="dece.html">DECE</a></li>
-          <li><a href="laboratorios.html">Laboratorios</a></li>
-			<li><a href="talleres.html">Talleres</a></li>
-			<li><a href="bastoneras.html">Bastoneras</a></li>
-			<li><a href="bandaueo.html">Banda UEO</a></li>
-        </ul>
-      </div>
-    <li><a href="#" onclick="mostrarSubmenu(event)"></a>
-      <div class="submenuh1">
-         <ul>
-         </ul>
-      </div>
-  </ul>
-</div>
+          <div class="menu-hamburguesa" onclick="mostrarMenu()">
+            <div class="barra"></div>
+            <div class="barra"></div>
+            <div class="barra"></div>
+          </div>
 
-<script>
-function mostrarMenu() {
-  var menu = document.getElementById("menuver1");
-  var barras = document.querySelectorAll(".barra");
-  
-  menu.classList.toggle("mostrar");
-  barras.forEach(barra => {
-    barra.classList.toggle("cruz");
-  });
-}
+          <div class="menuver1" id="menuver1">
+            <ul>
+              <li><a href="index.html">INICIO</a></li>
+              <li><a href="#" onclick="mostrarSubmenu(event)">QUIÉNES SOMOS</a>
+                <div class="submenuh1">
+                  <ul>
+                    <li><a href="estrategico.html">PROPÓSITO</a></li>
+                    <li><a href="operativo.html">OBJETIVOS</a></li>
+                    <li><a href="valores.html">VALORES</a></li>
+                    <li><a href="simbolos.html">SÍMBOLOS</a></li>
+                    <li><a href="permisos.html">ACUERDOS</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li><a href="oferta.html" onclick="mostrarSubmenu(event)">OFERTA ACADÉMICA</a>
+                <div class="submenuh1">
+                  <ul>
+                    <li><a href="inicial.html">INICIAL</a></li>
+                    <li><a href="egb.html">EDUCACIÓN BÁSICA</a></li>
+                    <li><a href="bciencias.html">BACHILLERATO EN CIENCIAS</a></li>
+                    <li><a href="btecnico.html">BACHILLERATO TÉCNICO</a></li>
+                  </ul>
+                </div>
+              <li><a href="#" onclick="mostrarSubmenu(event)">SERVICIOS</a>
+                <div class="submenuh1">
+                  <ul>
+                    <li><a href="dece.html">DECE</a></li>
+                    <li><a href="laboratorios.html">Laboratorios</a></li>
+                    <li><a href="talleres.html">Talleres</a></li>
+                    <li><a href="bastoneras.html">Bastoneras</a></li>
+                    <li><a href="bandaueo.html">Banda UEO</a></li>
+                  </ul>
+                </div>
+              <li><a href="#" onclick="mostrarSubmenu(event)"></a>
+                <div class="submenuh1">
+                  <ul>
+                  </ul>
+                </div>
+            </ul>
+          </div>
 
-function mostrarSubmenu(event) {
-  event.preventDefault(); // Evitar que el enlace se siga al hacer clic
-  var submenu = event.target.nextElementSibling; // Obtener el submenu del elemento clicado
-  submenu.classList.toggle("submenu-visible"); // Alternar la visibilidad del submenu
-}
-</script>			
-			<div class="collapse navbar-collapse" id="navbarSupportedContent">
+          //SCRIPT CREADO EN JS
+          <script src="js/menu.js"></script>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
               <ul class="navbar-nav  ">
                 <li class="nav-item active">
                   <a class="nav-link" href="index.html"> <span class="sr-only">(current)</span></a>
                 </li>
-				  
-				  <ul class="navbar-nav mr-auto">
-					  
-					  <li class="nav-item"> 
-			  
-                        <a class="nav-link" href="index.html">INICIO&nbsp;&nbsp;
-									 
-								  </a><div class="submenu">
-				
-                
-            </div>
-                
-		   <li class="nav-item"> 
-			  
-                                 <a class="nav-link" href="#">QUIÉNES&nbsp;SOMOS&nbsp;&nbsp;
-									 
-		     </a><div class="submenu">
-				
-                <a class="submenu-item" href="promisional.html">Propósito</a>
-                <a class="submenu-item" href="objetivos.html">Objetivos</a>
-                <a class="submenu-item" href="valores.html">Valores</a>
-				<a class="submenu-item" href="simbolos.html">Símbolos</a>
-				<a class="submenu-item" href="permisos.html">Acuerdos Ministeriales</a>
-            </div>
-                
-                <li class="nav-item ">
-                  <a class="nav-link" href="index.html"> Oferta&nbsp;Académica</a>
-					
-				<div class="submenu">
-				<a class="submenu-item" href="inicial.html">Educación Inicial</a>
-                <a class="submenu-item" href="egb.html">Educación General Básica</a>
-                <a class="submenu-item" href="bciencias.html">Bachillerato en Ciencias</a>
-                <a class="submenu-item" href="btecnico.html">Bachillerato Técnico</a>
-			</div>
-                </li>
 
-                <li class="nav-item">
-                 </li>
-				   <li class="nav-item">
-                                 <a class="nav-link" href="#">SERVICIOS&nbsp; </a>
-								  <div class="submenu">
-				<a class="submenu-item" href="dece.html">DECE</a>
-                <a class="submenu-item" href="laboratorios.html">Laboratorios</a>
-				<a class="submenu-item" href="talleres.html">Talleres</a>
-				<a class="submenu-item" href="bastoneras.html">Grupo de Bastoneras</a>
-			    <a class="submenu-item" href="bandaueo.html">Banda de Paz</a>
-            </div>
+                <ul class="navbar-nav mr-auto">
 
-                <li class="nav-item">
-                </li>
-				 
+                  <li class="nav-item">
 
-              </ul>
-             
+                    <a class="nav-link" href="index.html">INICIO&nbsp;&nbsp;
+
+                    </a>
+                    <div class="submenu">
+
+
+                    </div>
+
+                  <li class="nav-item">
+
+                    <a class="nav-link" href="#">QUIÉNES&nbsp;SOMOS&nbsp;&nbsp;
+
+                    </a>
+                    <div class="submenu">
+
+                      <a class="submenu-item" href="promisional.html">Propósito</a>
+                      <a class="submenu-item" href="objetivos.html">Objetivos</a>
+                      <a class="submenu-item" href="valores.html">Valores</a>
+                      <a class="submenu-item" href="simbolos.html">Símbolos</a>
+                      <a class="submenu-item" href="permisos.html">Acuerdos Ministeriales</a>
+                    </div>
+
+                  <li class="nav-item ">
+                    <a class="nav-link" href="index.html"> Oferta&nbsp;Académica</a>
+
+                    <div class="submenu">
+                      <a class="submenu-item" href="inicial.html">Educación Inicial</a>
+                      <a class="submenu-item" href="egb.html">Educación General Básica</a>
+                      <a class="submenu-item" href="bciencias.html">Bachillerato en Ciencias</a>
+                      <a class="submenu-item" href="btecnico.html">Bachillerato Técnico</a>
+                    </div>
+                  </li>
+
+                  <li class="nav-item">
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">SERVICIOS&nbsp; </a>
+                    <div class="submenu">
+                      <a class="submenu-item" href="dece.html">DECE</a>
+                      <a class="submenu-item" href="laboratorios.html">Laboratorios</a>
+                      <a class="submenu-item" href="talleres.html">Talleres</a>
+                      <a class="submenu-item" href="bastoneras.html">Grupo de Bastoneras</a>
+                      <a class="submenu-item" href="bandaueo.html">Banda de Paz</a>
+                    </div>
+
+                  <li class="nav-item">
+                  </li>
+
+
+                </ul>
+
             </div>
         </nav>
       </div>
     </header>
-  
+
     <!-- header section strats -->
     <!-- slider -->
 
     <div class="slider">
-        <!-- list Items -->
-        <div class="list">
-            <div class="item active">
-                <img src="image/bn2.jpg">
-                <div class="content">
-                    <p>Desarrollamos la</p>
-                    <h2 style="color: #f5a425;">Creatividad</h2>
-                     <p class="mi-clase">
-                       Formando estudiantes activos protagonistas de su propio aprendizaje.
-                       
-                    </p>
-                </div>
-            </div>
-            <div class="item">
-                <img src="image/bn1.jpg">
-                <div class="content">
-                    <p>Trabajo</p>
-                    <h2 style="color: #f5a425;">Cooperativo</h2>
-                    <p class="mi-clase">Logrando un aprendizaje significativo, en beneficio de la sociedad.
-                    </p>
+      <!-- list Items -->
+      <div class="list">
+        <div class="item active">
+          <img src="image/bn2.jpg">
+          <div class="content">
+            <p>Desarrollamos la</p>
+            <h2 style="color: #f5a425;">Creatividad</h2>
+            <p class="mi-clase">
+              Formando estudiantes activos protagonistas de su propio aprendizaje.
 
-                        
-                </div>
-            </div>
-            <div class="item">
-                <img src="image/bn3.jpg">
-                <div class="content">
-                    <p>Formación</p>
-                    <h2 style="color: #f5a425;">Integral </h2>
-                     <p class="mi-clase">
-                        Que responde al perfil de salida del bachiller ecuatoriano. 
-                        
-                    </p>
-                </div>
-            </div>
-          <div class="item">
-                <img src="image/bn4.jpg">
-                <div class="content">
-                    <p>Desarrollo de</p>
-                    <h2 style="color: #f5a425;">Habilidades</h2>
-                     <p class="mi-clase">
-                       Permitiéndoles incorporarse al campo laboral o continuar con sus estudios superiores.
-					 
-                    </p>
-                </div>
-            </div>
-            <div class="item">
-                <img src="image/bn5.jpg">
-                <div class="content">
-                    <p>Desarrollo de</p>
-                    <h2 style="color: #f5a425;">Destrezas</h2>
-                     <p class="mi-clase">
-                       Permitiéndoles incorporarse al campo laboral o continuar con sus estudios superiores.
-                    </p>
-                </div>
-            </div>
+            </p>
+          </div>
+        </div>
+        <div class="item">
+          <img src="image/bn1.jpg">
+          <div class="content">
+            <p>Trabajo</p>
+            <h2 style="color: #f5a425;">Cooperativo</h2>
+            <p class="mi-clase">Logrando un aprendizaje significativo, en beneficio de la sociedad.
+            </p>
+
+
+          </div>
+        </div>
+        <div class="item">
+          <img src="image/bn3.jpg">
+          <div class="content">
+            <p>Formación</p>
+            <h2 style="color: #f5a425;">Integral </h2>
+            <p class="mi-clase">
+              Que responde al perfil de salida del bachiller ecuatoriano.
+
+            </p>
+          </div>
+        </div>
+        <div class="item">
+          <img src="image/bn4.jpg">
+          <div class="content">
+            <p>Desarrollo de</p>
+            <h2 style="color: #f5a425;">Habilidades</h2>
+            <p class="mi-clase">
+              Permitiéndoles incorporarse al campo laboral o continuar con sus estudios superiores.
+
+            </p>
+          </div>
+        </div>
+        <div class="item">
+          <img src="image/bn5.jpg">
+          <div class="content">
+            <p>Desarrollo de</p>
+            <h2 style="color: #f5a425;">Destrezas</h2>
+            <p class="mi-clase">
+              Permitiéndoles incorporarse al campo laboral o continuar con sus estudios superiores.
+            </p>
+          </div>
+        </div>
       </div>
-        <!-- button arrows -->
-        <div class="arrows">
-            <button id="prev"><</button>
+      <!-- button arrows -->
+      <div class="arrows">
+        <button id="prev">
+          << /button>
             <button id="next">></button>
-        </div>
-			
-			
-        <!-- thumbnail -->
-        <div class="thumbnail">
-          <div class="item active">
-                <img src="image/bn2.jpg">
-                <div class="content">
-                    Desarrolamos la creatividad
-                </div>
-            </div>
-			
-			
-            <div class="item">
-                <img src="image/bn1.jpg">
-                <div class="content">
-                    Trabajo cooperativo
-                </div>
-            </div>
-            <div class="item">
-                <img src="image/bn3.jpg">
-                <div class="content">
-                    Formación integral
-                </div>
-            </div>
-            <div class="item">
-              <img src="image/bn4.jpg">
-                <div class="content">
-                    Desarrollo de habilidades
-                </div>
-            </div>
-			
-            <div class="item">
-              <img src="image/bn5.jpg">
-                <div class="content">
-                    Desarrollo de destrezas
-                </div>
-		  </div>
-		
-        </div>
-		
-			<!-- aqui tarjetas -->
-			
-			<section class="features">
-  <div class="container">
-    <div class="row">
-      <!-- TARJETA 1 -->
-      <div class="features-post">
-        <div class="features-content">
-          <div class="content-show">
-            <h4><i class="fa fa-desktop"></i>Sistema Académico</h4>
-          </div>
-          <div class="content-hide">
-            <p>Acasoft Next </p>
-            <div class="scroll-to-section"><a href="https://ueotavalo.app.acasoft-next.com/auth/login">Ingresar</a></div>
-          </div>
-        </div>
       </div>
 
-      <!-- TARJETA 2 -->
-      <div class="features-post">
-        <div class="features-content">
-          <div class="content-show">
-            <h4><i class="fa fa-graduation-cap"></i> Oferta Académica</h4>
-          </div>
-          <div class="content-hide">
-            <p>Descubre los programas académicos vigentes para tu formación profesional.</p>
-            <div class="scroll-to-section"><a href="oferta.html">Detalles</a></div>
+
+      <!-- thumbnail -->
+      <div class="thumbnail">
+        <div class="item active">
+          <img src="image/bn2.jpg">
+          <div class="content">
+            Desarrolamos la creatividad
           </div>
         </div>
-      </div>
 
-      <!-- TARJETA 3 -->
-      <div class="features-post">
-        <div class="features-content">
-          <div class="content-show">
-            <h4><i class="fa fa-book"></i> EVA</h4>
-          </div>
-          <div class="content-hide">
-            <p>Accede a nuestro Entorno Virtual de Aprendizaje para estudiantes y docentes.</p>
-            <div class="scroll-to-section"><a href="https://ueotavalo.edu.ec/grados2026/moodle/">Ir a EVA</a></div>
+
+        <div class="item">
+          <img src="image/bn1.jpg">
+          <div class="content">
+            Trabajo cooperativo
           </div>
         </div>
+        <div class="item">
+          <img src="image/bn3.jpg">
+          <div class="content">
+            Formación integral
+          </div>
+        </div>
+        <div class="item">
+          <img src="image/bn4.jpg">
+          <div class="content">
+            Desarrollo de habilidades
+          </div>
+        </div>
+
+        <div class="item">
+          <img src="image/bn5.jpg">
+          <div class="content">
+            Desarrollo de destrezas
+          </div>
+        </div>
+
       </div>
+
+      <!-- aqui tarjetas -->
+
+      <section class="features">
+        <div class="container">
+          <div class="row">
+            <!-- TARJETA 1 -->
+            <div class="features-post">
+              <div class="features-content">
+                <div class="content-show">
+                  <h4><i class="fa fa-desktop"></i>Sistema Académico</h4>
+                </div>
+                <div class="content-hide">
+                  <p>Acasoft Next </p>
+                  <div class="scroll-to-section"><a
+                      href="https://ueotavalo.app.acasoft-next.com/auth/login">Ingresar</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TARJETA 2 -->
+            <div class="features-post">
+              <div class="features-content">
+                <div class="content-show">
+                  <h4><i class="fa fa-graduation-cap"></i> Oferta Académica</h4>
+                </div>
+                <div class="content-hide">
+                  <p>Descubre los programas académicos vigentes para tu formación profesional.</p>
+                  <div class="scroll-to-section"><a href="oferta.html">Detalles</a></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TARJETA 3 -->
+            <div class="features-post">
+              <div class="features-content">
+                <div class="content-show">
+                  <h4><i class="fa fa-book"></i> EVA</h4>
+                </div>
+                <div class="content-hide">
+                  <p>Accede a nuestro Entorno Virtual de Aprendizaje para estudiantes y docentes.</p>
+                  <div class="scroll-to-section"><a href="https://ueotavalo.edu.ec/grados2026/moodle/">Ir a EVA</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- hasta aqui TARJETA  -->
+
+
     </div>
-  </div>
-</section>
-
-
-		<!-- hasta aqui TARJETA  -->	
-			
-			
-    </div>
-		<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-/>
-
-		
-		
-	
-  <!-- ... Tu slider aquí ... -->
-
-  <!-- TARJETAS ENCIMA DEL SLIDER -->
- 
-		
-		
-<section class="about_section layout_padding">
-    <div class="container">
-     
-
-
-<!-- Sección con línea animada inferior -->
-<!-- Sección con líneas animadas arriba y abajo -->
-<div style="padding:30px; border-radius:10px; margin-bottom:20px; position:relative;">
-
-    <!-- Línea superior animada -->
-    <div class="linea-animada-superior"></div>
-
-    <!-- Títulos -->
-    <h2 class="main-heading" style="text-align:center; color:#f5a425; font-weight:bold; margin:0;"> 82° Octogésimo Segundo Aniversario
-        
-    </h2>
-    <h2 class="main-heading" style="text-align:center; color:#f5a425; font-weight:bold; animation: subirBajar 2s infinite; margin:10px 0 20px 0;">
-        
-    </h2>
-
-    <!-- Texto -->
-    <p class="text-justify">
-        Ochenta y dos años de historia no son solo una cifra, sino el reflejo de un camino de compromiso inquebrantable con la educación de nuestra ciudadanía. Desde 1943, hemos sido un pilar fundamental en la formación de generaciones, contribuyendo al desarrollo de Otavalo y cantones aledaños al dotar a miles de estudiantes de las herramientas, el conocimiento y los valores necesarios para transformar sus vidas. Al celebrar este aniversario, renovamos nuestra vocación de servicio, mirando hacia el futuro con la convicción de seguir siendo un referente de calidad y excelencia educativa para las próximas generaciones.
-    </p>
-
-    <!-- Imagen -->
-    <div class="about_img-box">
-        <img src="images/UEO82.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
-    </div>
-
-    <!-- Línea inferior animada -->
-    <div class="linea-animada-inferior"></div>
-
-</div>
-
-<style>
-@keyframes subirBajar {
-    0% { opacity: 0; transform: translateY(-20px); }
-    25% { opacity: 1; transform: translateY(10px); }
-    50% { opacity: 1; transform: translateY(0px); }
-    75% { opacity: 1; transform: translateY(10px); }
-    100% { opacity: 0; transform: translateY(-20px); }
-}
-
-/* Línea superior animada */
-.linea-animada-superior {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 3px;
-    overflow: hidden;
-}
-
-.linea-animada-superior::before {
-    content: "";
-    display: block;
-    width: 50%;
-    height: 100%;
-    background: #f5a425;
-    animation: moverLinea 2s linear infinite;
-}
-
-/* Línea inferior animada */
-.linea-animada-inferior {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 3px;
-    overflow: hidden;
-}
-
-.linea-animada-inferior::before {
-    content: "";
-    display: block;
-    width: 50%;
-    height: 100%;
-    background: #f5a425;
-    animation: moverLinea 2s linear infinite;
-}
-
-/* Animación de desplazamiento */
-@keyframes moverLinea {
-    0% { transform: translateX(-100%); }
-    100% { transform: translateX(100%); }
-}
-</style>
-
-  </section>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
 
 
-  
+
+    <!-- ... Tu slider aquí ... -->
+
+    <!-- TARJETAS ENCIMA DEL SLIDER -->
+
+
+
+    <section class="about_section layout_padding">
+      <div class="container">
+
+
+
+        <!-- Sección con línea animada inferior -->
+        <!-- Sección con líneas animadas arriba y abajo -->
+        <div style="padding:30px; border-radius:10px; margin-bottom:20px; position:relative;">
+
+          <!-- Línea superior animada -->
+          <div class="linea-animada-superior"></div>
+
+          <!-- Títulos -->
+          <h2 class="main-heading" style="text-align:center; color:#f5a425; font-weight:bold; margin:0;"> 82° Octogésimo
+            Segundo Aniversario
+
+          </h2>
+          <h2 class="main-heading"
+            style="text-align:center; color:#f5a425; font-weight:bold; animation: subirBajar 2s infinite; margin:10px 0 20px 0;">
+
+          </h2>
+
+          <!-- Texto -->
+          <p class="text-justify">
+            Ochenta y dos años de historia no son solo una cifra, sino el reflejo de un camino de compromiso
+            inquebrantable con la educación de nuestra ciudadanía. Desde 1943, hemos sido un pilar fundamental en la
+            formación de generaciones, contribuyendo al desarrollo de Otavalo y cantones aledaños al dotar a miles de
+            estudiantes de las herramientas, el conocimiento y los valores necesarios para transformar sus vidas. Al
+            celebrar este aniversario, renovamos nuestra vocación de servicio, mirando hacia el futuro con la convicción
+            de seguir siendo un referente de calidad y excelencia educativa para las próximas generaciones.
+          </p>
+
+          <!-- Imagen -->
+          <div class="about_img-box">
+            <img src="images/UEO82.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+          </div>
+
+          <!-- Línea inferior animada -->
+          <div class="linea-animada-inferior"></div>
+
+        </div>
+
+        <style>
+          @keyframes subirBajar {
+            0% {
+              opacity: 0;
+              transform: translateY(-20px);
+            }
+
+            25% {
+              opacity: 1;
+              transform: translateY(10px);
+            }
+
+            50% {
+              opacity: 1;
+              transform: translateY(0px);
+            }
+
+            75% {
+              opacity: 1;
+              transform: translateY(10px);
+            }
+
+            100% {
+              opacity: 0;
+              transform: translateY(-20px);
+            }
+          }
+
+          /* Línea superior animada */
+          .linea-animada-superior {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            overflow: hidden;
+          }
+
+          .linea-animada-superior::before {
+            content: "";
+            display: block;
+            width: 50%;
+            height: 100%;
+            background: #f5a425;
+            animation: moverLinea 2s linear infinite;
+          }
+
+          /* Línea inferior animada */
+          .linea-animada-inferior {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            overflow: hidden;
+          }
+
+          .linea-animada-inferior::before {
+            content: "";
+            display: block;
+            width: 50%;
+            height: 100%;
+            background: #f5a425;
+            animation: moverLinea 2s linear infinite;
+          }
+
+          /* Animación de desplazamiento */
+          @keyframes moverLinea {
+            0% {
+              transform: translateX(-100%);
+            }
+
+            100% {
+              transform: translateX(100%);
+            }
+          }
+        </style>
+
+    </section>
+
+
+
+
 
     <script src="js/app1.js"></script>
-	
-		
-	<section class="about_section layout_padding">
-    <div class="container">
-      <h2 class="main-heading ">
-      Unidad Educativa "Otavalo"</h2>
-      <p class="text-justify">
-        
-La Unidad Educativa Otavalo fue creada un 11 de septiembre de 1943, mediante acuerdo Número 1418 con el nombre de Instituto Municipal Otavalo, modalidad de colegio mixto y bajo principios de humanismo, solidaridad y desarrollo educativo. Es oportuno recorrer su trayectoria en la línea del tiempo para recordar, reconocer y renovar nuestra gratitud a todos aquellos, hombres y mujeres, visionarios que han dejado su huella y han escrito en sus páginas el legado a su querido pueblo natal. Todo nuestro respeto a quienes emprendieron su creación, los señores: Víctor Alejandro Jaramillo, Eleodoro de la Torre, José Julio Cabascango , Manuel Carrillo, Paulino Garcés, Eliécer Páez, Alfredo Velasco, Jorge Guerra… y demás personas, como padres de familia, docentes, autoridades, que seguro en su momento oportuno brindaron incondicionalmente su apoyo. Su primera edificación educativa, se ubicó en el antiguo mercado 24 de Mayo, construido gracias a fondos donados por el ilustre otavaleño Dr. Modesto Jaramillo Egas.
 
-      </p>
-      <div class="about_img-box ">
-        <img src="images/cno1.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
-      </div>
-      <div class="d-flex justify-content-center mt-5">
-        <a href="historia.html" class="call_to-btn  ">
 
-          <span>
-            Leer más...
-        </span>
-          
-        </a>
-      </div>
-    </div>
-  </section>
+    <section class="about_section layout_padding">
+      <div class="container">
+        <h2 class="main-heading ">
+          Unidad Educativa "Otavalo"</h2>
+        <p class="text-justify">
 
-	
-		
-  
-  <!-- about section -->
+          La Unidad Educativa Otavalo fue creada un 11 de septiembre de 1943, mediante acuerdo Número 1418 con el nombre
+          de Instituto Municipal Otavalo, modalidad de colegio mixto y bajo principios de humanismo, solidaridad y
+          desarrollo educativo. Es oportuno recorrer su trayectoria en la línea del tiempo para recordar, reconocer y
+          renovar nuestra gratitud a todos aquellos, hombres y mujeres, visionarios que han dejado su huella y han
+          escrito en sus páginas el legado a su querido pueblo natal. Todo nuestro respeto a quienes emprendieron su
+          creación, los señores: Víctor Alejandro Jaramillo, Eleodoro de la Torre, José Julio Cabascango , Manuel
+          Carrillo, Paulino Garcés, Eliécer Páez, Alfredo Velasco, Jorge Guerra… y demás personas, como padres de
+          familia, docentes, autoridades, que seguro en su momento oportuno brindaron incondicionalmente su apoyo. Su
+          primera edificación educativa, se ubicó en el antiguo mercado 24 de Mayo, construido gracias a fondos donados
+          por el ilustre otavaleño Dr. Modesto Jaramillo Egas.
 
-  <!-- teacher section -->
-  <section class="teacher_section layout_padding-bottom">
-    <div class="container">
-      <h2 class="main-heading ">
-      Oferta Académica</h2>
-      <p class="text-justify"> <strong>Educación Inicial</strong>.- Que corresponde al nivel Inicial (I y II) que involucra acompañamiento al desarrollo integral que considera los aspectos cognitivo, afectivo, psicomotriz, social, de identidad, autonomía y pertenencia a la comunidad y región de los niños y niñas desde los tres años hasta los cinco años de edad. &nbsp;</p>
-      <p class="text-justify"> <strong>Educación General Básica</strong>.-&nbsp;Correspondiente a los subniveles educativos: Preparatoria (1ero de Básica) Elemental (2do a 4to de Básica), Media 5to a 7mo de Básica) cuyo objeto es desarrollar las capacidades, habilidades, destrezas y competencias de las niñas y niños. Además correspondiente a los subniveles educativos de (8vo a 10mo de Básica) cuyo objeto es desarrollar las capacidades, habilidades, destrezas y competencias de los estudiantes y para participar en forma crítica, responsable y solidaria en la vida ciudadana y continuar los estudios de bachillerato.</p>
-      <p class="text-justify"><strong>Bachillerato en Ciencias</strong>.-&nbsp;Desarrolla en las y los estudiantes capacidades permanentes de aprendizaje y competencias ciudadanas, y los prepara para el trabajo, el emprendimiento, y para el acceso al Sistema de Educación Superior.&nbsp;</p>
-      <p class="text-justify"><strong> Bachillerato Técnico</strong>.- En la Figura profesional de Electromecánica Automotriz&nbsp; que se enfoca en&nbsp; ejecutar el diagnóstico, mantenimiento y reparación de los sistemas eléctricos-electrónicos, motores de combustión interna, tren de rodaje y sistemas de seguridad y confortabilidad del vehículo.&nbsp; Además se oferta Electrónica de Consumo cuyo enfoque es instalar, mantener y reparar equipos y sistemas electrónicos de audio e imagen, microinformáticos, microprocesados y telefonía realizando el servicio técnico en condiciones de calidad.  &nbsp; </p>
-	
-		<br>	
-			
-  <div class="variable-width">
-  <div><img src="images/inicial1.jpg" alt=""></div>
-  <div><img src="images/basica1.jpg" alt=""></div>
-  <div><img src="images/bach2.jpg" alt=""></div>
-		<div><img src="images/bt1.jpg" alt=""></div>
-  <!-- Agrega más diapositivas según sea necesario -->
-</div>
-
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-<script>
-  $(document).ready(function(){
-    $('.variable-width').slick({
-      dots: true,
-      infinite: true,
-      speed: 300,
-      slidesToShow: 1,
-      centerMode: true,
-      variableWidth: true,
-      autoplay: true, // Hace que el carrusel se mueva automáticamente
-      autoplaySpeed: 1000, // Establece la velocidad de cambio de diapositivas en milisegundos (1 segundo)
-      pauseOnHover: false // Evita que el carrusel se detenga al pasar el cursor sobre él
-    });
-  });
-</script>
-		
-		<br>
-		<br>
-		<br>
-	 <div class="container">
-       <h2 class="main-heading" style="margin-bottom: 10px;">MSc. Saulo Molina Bohórquez - Rector </h2>
-       <br>
-          
-  <div class="card">
-    <div class="card-body">
-      <div class="d-flex flex-wrap align-items-center">
-        <div class="image-container">
-			<img src="images/Sr.Rector.png" alt="Descripción de la imagen"style="border-radius: 10px;">
-			</div>
-        <div class="text-container">
-          <p class="text-justify">Querida comunidad educativa de la Unidad Educativa “Otavalo”:
-Asumir la Rectoría de esta noble y gloriosa institución es para mí un honor y una gran responsabilidad. Lo hago con profundo orgullo como exalumno, con el compromiso de servir a la niñez y juventud otavaleña, y con la convicción de que la educación es el camino para transformar vidas y construir un mejor futuro.
-Durante 15 años he compartido con ustedes la hermosa tarea de la docencia, y ahora, desde este nuevo rol, reafirmo mi compromiso de trabajar por una gestión caracterizada por la innovación, la excelencia académica y el fortalecimiento de los valores humanos que distinguen a nuestra institución.
-Invito a estudiantes, docentes, padres de familia y a toda la comunidad a sumar esfuerzos, con unidad y responsabilidad, para seguir engrandeciendo a la Unidad Educativa “Otavalo”, que este año celebra orgullosamente sus 82 años de historia y servicio educativo.
-Juntos, con respeto, compromiso y visión de futuro, lograremos grandes resultados en beneficio de nuestros estudiantes, quienes son la razón de ser de nuestro trabajo.
-
-¡Por el libro, alcanzar la victoria!
-
-Con aprecio y gratitud,
-Mgs. Saulo Molina Bohórquez
-Rector (e)
-Unidad Educativa "Otavalo" </p>
+        </p>
+        <div class="about_img-box ">
+          <img src="images/cno1.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
         </div>
-	  </div>
-    </div>
-  </div>
-</div>
-<div class="d-flex justify-content-center mt-3">
-        <a href="historia.html" class="call_to-btn  ">
-          <span>
-            Leer Más...
-          </span>
-          
-        </a>
-      </div>
-    </div>
-  </section>
+        <div class="d-flex justify-content-center mt-5">
+          <a href="historia.html" class="call_to-btn  ">
 
-  <!-- teacher section -->
-
-  <!-- vehicle section -->
-  
-
-  <!-- vehicle section -->
-  <!-- client section -->
-  <section class="client_section layout_padding">
-    <div class="container">
-      <h2 class="main-heading ">
-      Comentarios de nuestros representantes</h2>
-      <p class="text-center">
-        Cuando pensamos en la educación de nuestros hijos, no solo estamos buscando un lugar donde reciban conocimientos.
-      </p>
-      <div class="layout_padding2">
-        <div class="client_container d-flex flex-column">
-          <div class="client_detail d-flex align-items-center">
-            <div class="client_img-box ">
-								
-              <img src="images/student.png" alt="">
-            </div>
-            <div class="client_detail-box">
-              <h4>
-              Sra. Fernanda Ruiz </h4>
-              <span>
-              (REPRESENTANTE)
+            <span>
+              Leer más...
             </span>
-            </div>
-          </div>
-          <div class="client_text mt-4">
-            <p class="text-justify">
-            Tras evaluar diferentes opciones, encontré que la Unidad Educativa Otavalo destacada por varios motivos:  
 
- Me atrajo su enfoque en el desarrollo integral del estudiante, combinando altos estándares académicos con actividades extracurriculares.  
- La importancia que otorgan a la formación en valores me parece esencial para la construcción de un futuro responsable y ético en mi hijo.  
-La calidad de sus instalaciones y el acceso a herramientas modernas permiten un ambiente propicio para el aprendizaje.  
-Su reconocimiento de las tradiciones y cultura es un factor invaluable que aporta al enriquecimiento de los estudiantes en un entorno de respeto e inclusión.  Atentamente, Fernanda Ruiz  </p>
-          </div>
+          </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
 
 
 
-  <!-- client section -->
+    <!-- about section -->
 
-  <!-- contact section -->
+    <!-- teacher section -->
+    <section class="teacher_section layout_padding-bottom">
+      <div class="container">
+        <h2 class="main-heading ">
+          Oferta Académica</h2>
+        <p class="text-justify"> <strong>Educación Inicial</strong>.- Que corresponde al nivel Inicial (I y II) que
+          involucra acompañamiento al desarrollo integral que considera los aspectos cognitivo, afectivo, psicomotriz,
+          social, de identidad, autonomía y pertenencia a la comunidad y región de los niños y niñas desde los tres años
+          hasta los cinco años de edad. &nbsp;</p>
+        <p class="text-justify"> <strong>Educación General Básica</strong>.-&nbsp;Correspondiente a los subniveles
+          educativos: Preparatoria (1ero de Básica) Elemental (2do a 4to de Básica), Media 5to a 7mo de Básica) cuyo
+          objeto es desarrollar las capacidades, habilidades, destrezas y competencias de las niñas y niños. Además
+          correspondiente a los subniveles educativos de (8vo a 10mo de Básica) cuyo objeto es desarrollar las
+          capacidades, habilidades, destrezas y competencias de los estudiantes y para participar en forma crítica,
+          responsable y solidaria en la vida ciudadana y continuar los estudios de bachillerato.</p>
+        <p class="text-justify"><strong>Bachillerato en Ciencias</strong>.-&nbsp;Desarrolla en las y los estudiantes
+          capacidades permanentes de aprendizaje y competencias ciudadanas, y los prepara para el trabajo, el
+          emprendimiento, y para el acceso al Sistema de Educación Superior.&nbsp;</p>
+        <p class="text-justify"><strong> Bachillerato Técnico</strong>.- En la Figura profesional de Electromecánica
+          Automotriz&nbsp; que se enfoca en&nbsp; ejecutar el diagnóstico, mantenimiento y reparación de los sistemas
+          eléctricos-electrónicos, motores de combustión interna, tren de rodaje y sistemas de seguridad y
+          confortabilidad del vehículo.&nbsp; Además se oferta Electrónica de Consumo cuyo enfoque es instalar, mantener
+          y reparar equipos y sistemas electrónicos de audio e imagen, microinformáticos, microprocesados y telefonía
+          realizando el servicio técnico en condiciones de calidad. &nbsp; </p>
 
- 
+        <br>
 
-  <!-- end contact section -->
-
-  <!-- admission section -->
-  <section class="admission_section ">
-    <div class="container-fluid position-relative">
-      <div class="row h-100">
-        <div id="map" class="h-100 w-100 ">
+        <div class="variable-width">
+          <div><img src="images/inicial1.jpg" alt=""></div>
+          <div><img src="images/basica1.jpg" alt=""></div>
+          <div><img src="images/bach2.jpg" alt=""></div>
+          <div><img src="images/bt1.jpg" alt=""></div>
+          <!-- Agrega más diapositivas según sea necesario -->
         </div>
+
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+        <script>
+          $(document).ready(function () {
+            $('.variable-width').slick({
+              dots: true,
+              infinite: true,
+              speed: 300,
+              slidesToShow: 1,
+              centerMode: true,
+              variableWidth: true,
+              autoplay: true, // Hace que el carrusel se mueva automáticamente
+              autoplaySpeed: 1000, // Establece la velocidad de cambio de diapositivas en milisegundos (1 segundo)
+              pauseOnHover: false // Evita que el carrusel se detenga al pasar el cursor sobre él
+            });
+          });
+        </script>
+
+        <br>
+        <br>
+        <br>
         <div class="container">
-          <div class="admission_container position-absolute">
-            <div class="admission_img-box">
-              <img src="images/kidss1.jpg" alt="">
-            </div>
-            <div class="admission_detail">
-              <h3>
-                Admisiones
-              </h3>
-              <p class="mt-3 mb-4">
-               Se realizán según cronograma del MinEduc en su aplicación, o en el Distrito 10D02 Educación.&nbsp; </p>
-              <div class="">
-                <a href="https://juntos.educacion.gob.ec/" class="admission_btn btn_on-hover">
-                  Leer más...
-                </a>
-              </div>
+          <h2 class="main-heading" style="margin-bottom: 10px;">MSc. Saulo Molina Bohórquez - Rector </h2>
+          <br>
 
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex flex-wrap align-items-center">
+                <div class="image-container">
+                  <img src="images/Sr.Rector.png" alt="Descripción de la imagen" style="border-radius: 10px;">
+                </div>
+                <div class="text-container">
+                  <p class="text-justify">Querida comunidad educativa de la Unidad Educativa “Otavalo”:
+                    Asumir la Rectoría de esta noble y gloriosa institución es para mí un honor y una gran
+                    responsabilidad. Lo hago con profundo orgullo como exalumno, con el compromiso de servir a la niñez
+                    y juventud otavaleña, y con la convicción de que la educación es el camino para transformar vidas y
+                    construir un mejor futuro.
+                    Durante 15 años he compartido con ustedes la hermosa tarea de la docencia, y ahora, desde este nuevo
+                    rol, reafirmo mi compromiso de trabajar por una gestión caracterizada por la innovación, la
+                    excelencia académica y el fortalecimiento de los valores humanos que distinguen a nuestra
+                    institución.
+                    Invito a estudiantes, docentes, padres de familia y a toda la comunidad a sumar esfuerzos, con
+                    unidad y responsabilidad, para seguir engrandeciendo a la Unidad Educativa “Otavalo”, que este año
+                    celebra orgullosamente sus 82 años de historia y servicio educativo.
+                    Juntos, con respeto, compromiso y visión de futuro, lograremos grandes resultados en beneficio de
+                    nuestros estudiantes, quienes son la razón de ser de nuestro trabajo.
+
+                    ¡Por el libro, alcanzar la victoria!
+
+                    Con aprecio y gratitud,
+                    Mgs. Saulo Molina Bohórquez
+                    Rector (e)
+                    Unidad Educativa "Otavalo" </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center mt-3">
+          <a href="historia.html" class="call_to-btn  ">
+            <span>
+              Leer Más...
+            </span>
+
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- teacher section -->
+
+    <!-- vehicle section -->
+
+
+    <!-- vehicle section -->
+    <!-- client section -->
+    <section class="client_section layout_padding">
+      <div class="container">
+        <h2 class="main-heading ">
+          Comentarios de nuestros representantes</h2>
+        <p class="text-center">
+          Cuando pensamos en la educación de nuestros hijos, no solo estamos buscando un lugar donde reciban
+          conocimientos.
+        </p>
+        <div class="layout_padding2">
+          <div class="client_container d-flex flex-column">
+            <div class="client_detail d-flex align-items-center">
+              <div class="client_img-box ">
+
+                <img src="images/student.png" alt="">
+              </div>
+              <div class="client_detail-box">
+                <h4>
+                  Sra. Fernanda Ruiz </h4>
+                <span>
+                  (REPRESENTANTE)
+                </span>
+              </div>
+            </div>
+            <div class="client_text mt-4">
+              <p class="text-justify">
+                Tras evaluar diferentes opciones, encontré que la Unidad Educativa Otavalo destacada por varios motivos:
+
+                Me atrajo su enfoque en el desarrollo integral del estudiante, combinando altos estándares académicos
+                con actividades extracurriculares.
+                La importancia que otorgan a la formación en valores me parece esencial para la construcción de un
+                futuro responsable y ético en mi hijo.
+                La calidad de sus instalaciones y el acceso a herramientas modernas permiten un ambiente propicio para
+                el aprendizaje.
+                Su reconocimiento de las tradiciones y cultura es un factor invaluable que aporta al enriquecimiento de
+                los estudiantes en un entorno de respeto e inclusión. Atentamente, Fernanda Ruiz </p>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+
+
+
+    <!-- client section -->
+
+    <!-- contact section -->
+
+
+
+    <!-- end contact section -->
+
+    <!-- admission section -->
+    <section class="admission_section ">
+      <div class="container-fluid position-relative">
+        <div class="row h-100">
+          <div id="map" class="h-100 w-100 ">
+          </div>
+          <div class="container">
+            <div class="admission_container position-absolute">
+              <div class="admission_img-box">
+                <img src="images/kidss1.jpg" alt="">
+              </div>
+              <div class="admission_detail">
+                <h3>
+                  Admisiones
+                </h3>
+                <p class="mt-3 mb-4">
+                  Se realizán según cronograma del MinEduc en su aplicación, o en el Distrito 10D02 Educación.&nbsp;
+                </p>
+                <div class="">
+                  <a href="https://juntos.educacion.gob.ec/" class="admission_btn btn_on-hover">
+                    Leer más...
+                  </a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
 
 
 
 
 
-  <!-- admission section -->
+    <!-- admission section -->
 
 
-  <!-- landing section -->
-  <section class="landing_section layout_padding">
-    <div class="container">
-      <h2 class="main-heading">
-      UE Otavalo </h2>
-      <h2 class="main-heading number_heading">
-        Educación de calidad
+    <!-- landing section -->
+    <section class="landing_section layout_padding">
+      <div class="container">
+        <h2 class="main-heading">
+          UE Otavalo </h2>
+        <h2 class="main-heading number_heading">
+          Educación de calidad
 
-      </h2>
-      <p class="landing_detail text-center">
-      AV. JUAN DE ALBARRACÍN Y PANAMERICANA NORTE. FUNDADO EN 1943 </p>
-    </div>
-  </section>
+        </h2>
+        <p class="landing_detail text-center">
+          AV. JUAN DE ALBARRACÍN Y PANAMERICANA NORTE. FUNDADO EN 1943 </p>
+      </div>
+    </section>
 
-  <!-- end landing section -->
-
-
+    <!-- end landing section -->
 
 
-  <!-- footer section -->
-  <section class="container-fluid footer_section">
-    <p> COPYRIGHT &copy;2025 UNIDAD EDUCATIVA OTAVALO</p>
-  </section>
-  <!-- footer section -->
 
-  <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
-  <script type="text/javascript" src="js/bootstrap.js"></script>
 
-  <script>
-    // This example adds a marker to indicate the position of Bondi Beach in Sydney,
-    // Australia.
-    function initMap() {
-      var map = new google.maps.Map(document.getElementById('map'), {
-        zoom: 15,
-        center: {
-          lat: 0.238166,
-          lng: -78.257968
-        },
-      });
+    <!-- footer section -->
+    <section class="container-fluid footer_section">
+      <p> COPYRIGHT &copy;2025 UNIDAD EDUCATIVA OTAVALO</p>
+    </section>
+    <!-- footer section -->
 
-      var image = 'images/maps-and-flags.png';
-      var beachMarker = new google.maps.Marker({
-        position: {
-          lat: 0.238166,
-          lng: -78.257968
-        },
-        map: map,
-        icon: image
-      });
-    }
-  </script>
-  <!-- google map js -->
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA8eaHt9Dh5H57Zh0xVTqxVdBFCvFMqFjQ&callback=initMap">
-  </script>
-  <!-- end google map js -->
-	
+    <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.js"></script>
+
+    <script>
+      // This example adds a marker to indicate the position of Bondi Beach in Sydney,
+      // Australia.
+      function initMap() {
+        var map = new google.maps.Map(document.getElementById('map'), {
+          zoom: 15,
+          center: {
+            lat: 0.238166,
+            lng: -78.257968
+          },
+        });
+
+        var image = 'images/maps-and-flags.png';
+        var beachMarker = new google.maps.Marker({
+          position: {
+            lat: 0.238166,
+            lng: -78.257968
+          },
+          map: map,
+          icon: image
+        });
+      }
+    </script>
+    <!-- google map js -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA8eaHt9Dh5H57Zh0xVTqxVdBFCvFMqFjQ&callback=initMap">
+    </script>
+    <!-- end google map js -->
+
 </body>
 
 </html>
