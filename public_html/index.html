@@ -41,209 +41,9 @@
 
 
 </head>
-<style>
-  /* Realizado por Ruiz Nogales Rocío Guadalupe */
-  .nav-item {
-    position: relative;
-  }
 
-  .submenu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background-color: #121b2f;
-    /* #082465 Color de fondo transparente */
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    /* Efecto de sombra */
-    z-index: 1;
-    width: 195px;
-    /* Ajusta el ancho del submenú según tus necesidades 200PX */
-    border: #f5a425 px solid transparent;
-    /* Borde transparente */
-  }
-
-  .nav-item:hover .submenu {
-    display: block;
-  }
-
-  .submenu-item {
-    padding: 9px;
-    text-decoration: none;
-    font-family: 'Montserrat', sans-serif;
-    color: #f8f7f7;
-    /* Color del texto */
-    display: block;
-    border-bottom: 3px solid rgba(0, 0, 0, 0.062);
-    /* Línea transparente entre elementos */
-  }
-
-  .submenu-item:last-child {
-    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
-    /* Línea más gruesa en el último elemento */
-  }
-
-  .submenu-item:hover {
-    background-color: #f5a425;
-    /*#fec913  #f0f0f0Color de fondo al pasar el ratón */
-  }
-
-
-
-
-  /* Unidad Educativa Otavalo*/
-  .menu-hamburguesa {
-
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    cursor: pointer;
-    z-index: 1000;
-  }
-
-  .submenuh1 {
-    display: none;
-
-    font-family: 'Montserrat', sans-serif;
-    top: 100%;
-    left: 0;
-
-    background-color: rgba(8, 36, 101, 0.5);
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    z-index: 999;
-    width: 200px;
-    /* Ajusta el ancho del submenú según tus necesidades */
-    border: 0px solid transparent;
-
-
-  }
-
-
-
-  .submenu-visible {
-    display: block;
-  }
-
-
-  .submenuh1 li:hover {
-    background-color: #f5a425;
-    /* Color de fondo al pasar el ratón */
-
-
-
-  }
-
-  .barra {
-
-    width: 35px;
-    height: 2px;
-    background-color: white;
-    margin: 6px 0;
-    transition: 0.4s;
-  }
-
-  /* Estilos del menú vertical */
-  .menuver1 {
-    display: none;
-    /* Ocultar el menú por defecto */
-    position: static;
-    top: 0;
-    right: 0;
-    background-color: rgba(0, 0, 0, 0.5);
-    /* Fondo semi-transparente */
-    width: 200px;
-    /* Ancho del menú */
-    height: 100%;
-    padding: 20px;
-    box-sizing: border-box;
-    color: yellow;
-    /* Color de las letras */
-  }
-
-  .menuver1 ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  .menuver1 ul li {
-    margin-bottom: 10px;
-    position: relative;
-    /* Agregado */
-  }
-
-  .menuver1 ul li a {
-    color: #F4F4F0;
-    /* Color de los enlaces #fec913*/
-
-  }
-
-
-  /* Estilos del submenú ok */
-  .submenu-hamburguesa {
-    display: none;
-    /* Ocultar el submenú por defecto */
-    background-color: rgba(0, 0, 0, 0.5);
-    /* Fondo semi-transparente */
-    padding: 20px;
-    box-sizing: border-box;
-    color: yellow;
-    /* Color de las letras */
-  }
-
-  .submenu-hamburguesa ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  .submenu-hamburguesa ul li {
-    margin-bottom: 10px;
-    position: relative;
-    /* Agregado */
-  }
-
-
-
-
-
-
-
-  /* Mostrar el menú en dispositivos móviles */
-  @media only screen and (max-width: 600px) {
-    .menuver1 {
-      position: fixed;
-      width: 100%;
-      background-color: rgba(0, 0, 0, 0.5);
-      top: 0;
-      left: 0;
-      z-index: 999;
-    }
-
-    .submenu-hamburguesa {
-      position: top;
-      display: none;
-    }
-
-    .menuver1.mostrar {
-      display: block;
-    }
-
-
-
-
-    .barra:nth-child(1).cruz {
-      transform: rotate(-45deg) translate(-5px, 6px);
-    }
-
-    .barra:nth-child(2).cruz {
-      opacity: 0;
-    }
-
-    .barra:nth-child(3).cruz {
-      transform: rotate(45deg) translate(-5px, -6px);
-    }
-  }
-</style>
+<!-- Nueva hoja de estilos que esta en page/index.css -->
+<link rel="stylesheet" href="css/pages/index.css">
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
@@ -638,83 +438,8 @@
 
         </div>
 
-        <style>
-          @keyframes subirBajar {
-            0% {
-              opacity: 0;
-              transform: translateY(-20px);
-            }
-
-            25% {
-              opacity: 1;
-              transform: translateY(10px);
-            }
-
-            50% {
-              opacity: 1;
-              transform: translateY(0px);
-            }
-
-            75% {
-              opacity: 1;
-              transform: translateY(10px);
-            }
-
-            100% {
-              opacity: 0;
-              transform: translateY(-20px);
-            }
-          }
-
-          /* Línea superior animada */
-          .linea-animada-superior {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 3px;
-            overflow: hidden;
-          }
-
-          .linea-animada-superior::before {
-            content: "";
-            display: block;
-            width: 50%;
-            height: 100%;
-            background: #f5a425;
-            animation: moverLinea 2s linear infinite;
-          }
-
-          /* Línea inferior animada */
-          .linea-animada-inferior {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 3px;
-            overflow: hidden;
-          }
-
-          .linea-animada-inferior::before {
-            content: "";
-            display: block;
-            width: 50%;
-            height: 100%;
-            background: #f5a425;
-            animation: moverLinea 2s linear infinite;
-          }
-
-          /* Animación de desplazamiento */
-          @keyframes moverLinea {
-            0% {
-              transform: translateX(-100%);
-            }
-
-            100% {
-              transform: translateX(100%);
-            }
-          }
-        </style>
+        <!-- Enlace a la hoja de estilos para la animación -->
+        <link rel="stylesheet" href="css/pages/index-animacion.css">
 
     </section>
 
@@ -902,8 +627,6 @@
     </section>
 
 
-
-
     <!-- client section -->
 
     <!-- contact section -->
@@ -943,11 +666,6 @@
       </div>
     </section>
 
-
-
-
-
-
     <!-- admission section -->
 
 
@@ -966,8 +684,6 @@
     </section>
 
     <!-- end landing section -->
-
-
 
 
     <!-- footer section -->
