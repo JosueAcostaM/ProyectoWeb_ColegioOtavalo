@@ -1,0 +1,5 @@
+.DS_Store
+*.zip
+public_html/logs/
+public_html/webstats/
+public_html/wp-content/

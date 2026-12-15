@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+
+  <title>Educación Inicial Unidad Educativa Otavalo</title>
+
+
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrapIni.css" />
+  <!-- progress barstle -->
+  <link rel="stylesheet" href="css/css-circular-prog-bar.css">
+  <!-- fonts style -->
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,700&display=swap" rel="stylesheet">
+  <!-- font wesome stylesheet -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+  <!-- Custom styles for this template -->
+  <link href="css/styleIni1.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsiveIni.css" rel="stylesheet" />
+
+
+
+
+  <link rel="stylesheet" href="css/css-circular-prog-bar.css">
+
+
+</head>
+<style>
+      /* Estilos para el submenú */
+        .nav-item {
+            position: relative;
+        }
+
+        .submenu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #082465; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+            z-index: 1;
+            width: 200px; 
+            border: 0px solid transparent; /* Borde transparente */
+        }
+
+        .nav-item:hover .submenu {
+            display: block;
+        }
+
+        .submenu-item {
+            padding: 9px;
+            text-decoration: none;
+			 font-family: 'Montserrat', sans-serif;
+            color: #f8f7f7; /* Color del texto */
+            display: block;
+            border-bottom: 3px solid rgba(0, 0, 0, 0.062); /* Línea transparente entre elementos */
+        }
+
+        .submenu-item:last-child {
+            border-bottom: 2px solid rgba(0, 0, 0, 0.1); /* Línea más gruesa en el último elemento */
+        }
+
+        .submenu-item:hover {
+            background-color: #f5a425 ; /*#fec913  #f0f0f0Color de fondo al pasar el ratón */
+        }
+	.pdf-container {
+            width: 100%;
+            height: 600px;
+        }
+			 
+		/* Estilos del menú hamburguesa */
+.menu-hamburguesa {
+	
+  position: absolute;
+  top: 40px;
+  left: 50px;
+  cursor: pointer;
+  z-index: 1000;
+	
+}
+.submenuh1 {
+  display: none;
+	
+          font-family: 'Montserrat', sans-serif;
+            top: 100%;
+            left: 0;
+           
+	background-color: rgba(8, 36, 101, 0.5); /* 0.5 es el valor de transparencia (0 = totalmente transparente, 1 = totalmente opaco) */
+	border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Efecto de sombra */
+            z-index: 999;
+            width: 200px; /* Ajusta el ancho del submenú según tus necesidades */
+            border: 0px solid transparent; /* Borde transparente */
+	
+        
+}
+	
+	
+       
+.submenu-visible {
+  display: block;
+}
+	
+	
+ .submenuh1 li:hover {
+    background-color: #f5a425; /* Color de fondo al pasar el ratón */
+	 
+	 
+    
+}
+	
+.barra {
+	
+  width: 35px;
+  height: 3px;
+  background-color: white;
+  margin: 6px 0;
+	border-radius: 3px;
+  transition: 0.4s;
+	
+}
+
+/* Estilos del menú vertical */
+.menuver1 {
+  display: none; /* Ocultar el menú por defecto */
+  position: static;
+  top: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semi-transparente */
+  width: 200px; /* Ancho del menú */
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  color: yellow; /* Color de las letras */
+}
+
+.menuver1 ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menuver1 ul li {
+  margin-bottom: 10px;
+  position: relative; /* Agregado */
+}
+
+.menuver1 ul li a {
+  color: #F4F4F0;/* Color de los enlaces #fec913*/
+  
+}
+	
+
+/* Estilos del submenú hamburguesa */
+.submenu-hamburguesa {
+  display: none; /* Ocultar el submenú por defecto */
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semi-transparente */
+  padding: 20px;
+  box-sizing: border-box;
+  color: #f5a425; /* Color de las letras */
+}
+
+.submenu-hamburguesa ul {
+  list-style: none;
+  padding: 0;
+}
+
+.submenu-hamburguesa ul li {
+  margin-bottom: 10px;
+  position: relative; /* Agregado */
+}
+
+
+
+
+
+
+
+/* Mostrar el menú en dispositivos móviles */
+@media only screen and (max-width: 600px) {
+  .menuver1 {
+    position: fixed;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    top: 0;
+    left: 0;
+    z-index: 999;
+  }
+
+  .submenu-hamburguesa {
+    position: top;
+    display: none;
+  }
+
+  .menuver1.mostrar {
+    display: block;
+  }
+	
+	
+	
+
+  .barra:nth-child(1).cruz {
+    transform: rotate(-45deg) translate(-5px, 6px);
+  }
+
+  .barra:nth-child(2).cruz {
+    opacity: 0;
+  }
+
+  .barra:nth-child(3).cruz {
+    transform: rotate(45deg) translate(-5px, -6px);
+  }
+}
+	
+
+	
+    </style>
+	   
+	   
+<body>
+  <div class="top_container">
+    <!-- header section strats -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html">
+            <img src="images/logo12.png" alt="">
+            <span>
+              Unidad Educativa Otavalo
+            </span>
+          </a>
+          <div class="menu-hamburguesa" onclick="mostrarMenu()">
+  <div class="barra"></div>
+  <div class="barra"></div>
+  <div class="barra"></div>
+</div>
+
+<div class="menuver1" id="menuver1">
+  <ul>
+    <li><a href="index.html">INICIO</a></li>
+    <li><a href="#" onclick="mostrarSubmenu(event)">QUIÉNES SOMOS</a>
+      <div class="submenuh1">
+        <ul>
+          <li><a href="promisional.html">Propósito</a></li>
+          <li><a href="operativo.html">Objetivos</a></li>
+			<li><a href="valores.html">Valores</a></li>
+			<li><a href="simbolos.html">Símbolos</a></li>
+			<li><a href="permisos.html">Acuerdos</a></li>
+        </ul>
+      </div>
+    </li>
+     <li><a href="#" onclick="mostrarSubmenu(event)">OEFERTA ACADÉMICA</a>
+	   <div class="submenuh1">
+        <ul>
+          <li><a href="inicial.html">Educación Inicial</a></li>
+          <li><a href="egb.html">Educación General Básica</a></li>
+          <li><a href="bciencias.html">Bachillerato en Ciencias</a></li>
+			<li><a href="btecnico.html">Bachillerato Técnico</a></li>
+        </ul>
+      </div>
+     <li><a href="#" onclick="mostrarSubmenu(event)">SERVICIOS</a>
+	   <div class="submenuh1">
+        <ul>
+          <li><a href="dece.html">DECE</a></li>
+          <li><a href="laboratorios.html">Laboratorios</a></li>
+			<li><a href="talleres.html">Talleres</a></li>
+			<li><a href="bastoneras.html">Bastoneras</a></li>
+			<li><a href="bandaueo.html">Banda UEO</a></li>
+        </ul>
+      </div>
+	  <li><a href="#" onclick="mostrarSubmenu(event)"></a>
+	   <div class="submenuh1">
+        <ul>
+          
+        </ul>
+      </div>
+  </ul>
+</div>
+
+<script>
+function mostrarMenu() {
+  var menu = document.getElementById("menuver1");
+  var barras = document.querySelectorAll(".barra");
+  
+  menu.classList.toggle("mostrar");
+  barras.forEach(barra => {
+    barra.classList.toggle("cruz");
+  });
+}
+
+function mostrarSubmenu(event) {
+  event.preventDefault(); // Evitar que el enlace se siga al hacer clic
+  var submenu = event.target.nextElementSibling; // Obtener el submenu del elemento clicado
+  submenu.classList.toggle("submenu-visible"); // Alternar la visibilidad del submenu
+}
+</script>		
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
+              <ul class="navbar-nav  ">
+                <li class="nav-item active">
+                  <li class="nav-item ">
+                  <a class="nav-link" href="index.html"> Inicio </a>
+                </li>
+                
+                <li class="nav-item ">
+                  <a class="nav-link" href=""> Oferta académica </a>
+					
+				<div class="submenu">
+				<a class="submenu-item" href="inicial.html">Educación Inicial</a>
+                <a class="submenu-item" href="egb.html">Educación General Básica</a>
+                <a class="submenu-item" href="bciencias.html">Bachillerato en Ciencias</a>
+                <a class="submenu-item" href="btecnico.html">Bachillerato Técnico</a>
+			</div>
+                </li>
+
+                <li class="nav-item">
+                 </li>
+				   <li class="nav-item">
+                                 <a class="nav-link" href="#">SERVICIOS&nbsp; </a>
+								  <div class="submenu">
+				<a class="submenu-item" href="dece.html">DECE</a>
+                <a class="submenu-item" href="laboratorios.html">Laboratorios</a>
+				<a class="submenu-item" href="talleres.html">Talleres</a>
+				<a class="submenu-item" href="bastoneras.html">Grupo de Bastoneras</a>
+			    <a class="submenu-item" href="bandaueo.html">Banda de Paz</a>
+            </div>
+
+                <li class="nav-item">
+                </li>
+				  <li class="nav-item">
+                                
+              
+             
+            </div>
+        </nav>
+      </div>
+    </header>
+    <section class="hero_section ">
+      <div class="hero-container container">
+        <div class="hero_detail-box">
+          <h3>
+            Edúcame con cuidado <br>
+            estoy hecho de SUEÑOS
+          </h3>
+          <h1>
+            UEO Educación Inicial
+          </h1>
+          <p>
+            
+
+Es un nivel educativo que brinda a los niños de hasta los 4 años:
+
+La estructura de las bases físicas, psicológicas, cognitivas, sociales y emocionales.
+            
+          </p>
+          <div class="hero_btn-continer">
+            <a href="" class="call_to-btn btn_white-border">
+              <span>
+                Contáctanos
+            </span>
+            </a>
+          </div>
+        </div>
+        <div class="hero_img-container">
+          <div>
+            <img src="images/hero.png" alt="" class="img-fluid">
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- end header section -->
+
+  <!-- about section -->
+  <section class="about_section layout_padding">
+    <div class="container">
+      <h2 class="main-heading ">
+        Formamos a nuestros estudiantes
+      </h2>
+      <p class="text-justify">
+        Reconociendo las bases físicas, psicológicas, cognitivas, sociales y emocionales, ya que cada niño en esta edad es altamente sensible a las estimulaciones del mundo externo, respetando su ritmo propio de crecimiento y aprendizaje.
+
+Con oportunidades de aprendizaje, a través de estrategias metodológicas, apoyados del elementos motivadores, estimulando la exploración en ambientes ricos y diversos, con calidez, afecto e interacciones positivas, respetando su diversidad cultural, lingüística.
+
+El reconocimiento de la familia como primera institución educativa fomentando la corresponsabilidad entre el Estado y la Familia.
+      </p>
+      <div class="about_img-box ">
+        <img src="images/Ini1.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+      </div>
+     
+    </div>
+  </section>
+
+
+  <!-- about section -->
+
+  <!-- teacher section -->
+  <section class="teacher_section layout_padding-bottom">
+    <div class="container">
+      <h2 class="main-heading ">
+        Sus profesoras
+      </h2>
+      <p class="text-center">
+        Nuestras docentes en Educación Inicial son profesionales altamente capacitadas para: Diagnosticar, planificar, organizar, dirigir, supervisar y evaluar las acciones educativas. Propiciar la autoformación de la niñez preescolar con el fin de que alcance su desarrollo integral.
+      </p>
+      <div class="teacher_container layout_padding2">
+        <div class="card-deck">
+          <div class="card">
+            <img class="card-img-top" src="images/ARojas.png" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic. Anita Rojas</h5>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card-img-top" src="images/JParedes.png" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic. Jaqueline Paredes</h5>
+            </div>
+
+          </div>
+          <div class="card">
+            <img class="card-img-top" src="images/LicCarmita.jpg" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic. Carmen Moreno</h5>
+
+            </div>
+
+          </div>
+
+          <div class="card">
+            <img class="card-img-top" src="images/LicPauly.jpg" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic. Paulina Proaño</h5>
+
+            </div>
+		  </div>
+        </div>
+      </div>
+
+		
+		<div class="teacher_container layout_padding2">
+        <div class="card-deck">
+          <div class="card">
+            <img class="card-img-top" src="images/LicPily.jpg" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic. Pilar Arciniegas</h5>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card-img-top" src="images/LicGaby1.jpg" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic. Gabriela Tulcanazo</h5>
+            </div>
+
+          </div>
+          <div class="card">
+            <img class="card-img-top" src="images/LicSabry.jpg" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic. Sabrina Montalvo</h5>
+
+            </div>
+
+          </div>
+
+          <div class="card">
+            <img class="card-img-top" src="images/LicCirita.jpg" alt="" class="img-fluid" style="border-radius: 5px; width: 220px; height: 220px;" >
+            <div class="card-body">
+              <h5 class="card-title">Lic.Cira Gavilanes</h5>
+            </div>
+		  </div>
+        </div>
+      </div>
+
+
+
+      
+    </div>
+  </section>
+
+  <!-- teacher section -->
+
+  <!-- vehicle section -->
+  <section class="">
+    <div class="container">
+      <h2 class="main-heading ">
+        La educación inicial en la Unidad Educativa Otavalo
+      </h2>
+      <p class="text-justify">
+        Se presenta como un pilar fundamental en el desarrollo integral de los niños, reconociendo su singularidad y potencial desde las etapas más tempranas de la vida. Con un enfoque holístico y participativo, se propicia un ambiente acogedor y estimulante donde los pequeños exploran, interactúan y construyen conocimiento de manera activa y significativa. Desde una perspectiva inclusiva, se valora y respeta la diversidad cultural, lingüística y de capacidades, promoviendo así un sentido de pertenencia y respeto hacia el otro.
+      </p>
+		<p class="text-justify">
+        La pedagogía implementada en la Unidad Educativa Otavalo se sustenta en la teoría constructivista, que postula que los niños son agentes activos en la construcción de su propio aprendizaje. A través de actividades lúdicas, experimentales y artísticas, se estimula el desarrollo de habilidades cognitivas, sociales, emocionales y motoras, brindando un espacio propicio para el descubrimiento y la expresión individual. Los docentes, como facilitadores del proceso educativo, acompañan y orientan el aprendizaje, adaptándose a los ritmos y estilos de aprendizaje de cada niño, y estableciendo una estrecha relación con las familias para promover una educación integral y colaborativa.
+      </p>
+		<p class="text-justify">
+        Además, la Unidad Educativa Otavalo se compromete con el bienestar físico y emocional de los niños, proporcionando un entorno seguro y saludable que promueve hábitos de vida saludables y valores éticos. Se fomenta el respeto por el entorno natural y se integran prácticas de cuidado ambiental en la vida cotidiana de los niños, cultivando así una conciencia de responsabilidad y compromiso con el medio ambiente,  no solo se limita a la adquisición de conocimientos académicos, sino que busca formar personas íntegras, creativas y comprometidas con su entorno, preparándolas para enfrentar los desafíos del mundo actual con confianza y empatía.
+      </p>
+  </section>
+
+
+  <!-- vehicle section -->
+  <!-- client section -->
+ 
+
+
+
+  <!-- client section -->
+
+  <!-- contact section -->
+
+ 
+
+  <!-- end contact section -->
+
+  <!-- admission section -->
+  <section class="admission_section ">
+    <div class="container-fluid position-relative">
+      <div class="row h-100">
+        <div id="map" class="h-100 w-100 ">
+        </div>
+        <div class="container">
+          <div class="admission_container position-absolute">
+            <div class="admission_img-box">
+              <img src="images/kidss1.jpg" alt="">
+            </div>
+            <div class="admission_detail">
+              <h3>
+                Admisiones
+              </h3>
+              <p class="mt-3 mb-4">
+              Se realizán según cronograma del MinEduc en su aplicación, y/o en el Distrito 10D02 Educación. </p>
+              <div class="">
+                <a href="https://juntos.educacion.gob.ec/" class="admission_btn btn_on-hover">
+                  Leer más...
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- admission section -->
+
+
+  <!-- landing section -->
+  <section class="landing_section layout_padding">
+    <div class="container">
+      <h2 class="main-heading">
+      UE Otavalo </h2>
+      <h2 class="main-heading number_heading">
+        Ciencia y Trabajo
+
+      </h2>
+      <p class="landing_detail text-center">
+      C. HERNANDO DE PAREDES Y SEBASTIÁN MANRIQUE. ANTES JARDÍN DE INFANTES BENJAMÍN CARRIÓN </p>
+    </div>
+  </section>
+
+  <!-- end landing section -->
+
+
+
+
+  <!-- footer section -->
+  <section class="container-fluid footer_section">
+    <p>
+    COPYRIGHT  &copy; 2025 UNIDAD EDUCATIVA OTAVALO</p>
+  </section>
+  <!-- footer section -->
+
+  <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
+  <script type="text/javascript" src="js/bootstrap.js"></script>
+
+  <script>
+    // This example adds a marker to indicate the position of Bondi Beach in Sydney,
+    // Australia.
+    function initMap() {
+      var map = new google.maps.Map(document.getElementById('map'), {
+        zoom: 15,
+        center: {
+          lat: 0.238166,
+          lng: -78.257968
+        },
+      });
+
+      var image = 'images/maps-and-flags.png';
+      var beachMarker = new google.maps.Marker({
+        position: {
+          lat: 0.238166,
+          lng: -78.257968
+        },
+        map: map,
+        icon: image
+      });
+    }
+  </script>
+  <!-- google map js -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA8eaHt9Dh5H57Zh0xVTqxVdBFCvFMqFjQ&callback=initMap">
+  </script>
+  <!-- end google map js -->
+</body>
+
+</html>
