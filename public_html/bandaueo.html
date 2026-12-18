@@ -34,214 +34,9 @@
 
 
 </head>
-<style>
-  /* Estilos para el submenú */
-  .nav-item {
-    position: relative;
-  }
 
-  .submenu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background-color: #082465;
-    /* Color de fondo transparente */
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    /* Efecto de sombra */
-    z-index: 1;
-    width: 200px;
-    /* Ajusta el ancho del submenú según tus necesidades */
-    border: 0px solid transparent;
-    /* Borde transparente */
-  }
-
-  .nav-item:hover .submenu {
-    display: block;
-  }
-
-  .submenu-item {
-    padding: 9px;
-    text-decoration: none;
-    font-family: 'Montserrat', sans-serif;
-    color: #f8f7f7;
-    /* Color del texto */
-    display: block;
-    border-bottom: 3px solid rgba(0, 0, 0, 0.062);
-    /* Línea transparente entre elementos */
-  }
-
-  .submenu-item:last-child {
-    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
-    /* Línea más gruesa en el último elemento */
-  }
-
-  .submenu-item:hover {
-    background-color: #f5a425;
-    /*#fec913  #f0f0f0Color de fondo al pasar el ratón */
-  }
-
-
-
-  /* Estilos del menú hamburguesa */
-  .menu-hamburguesa {
-
-    position: absolute;
-    top: 40px;
-    left: 50px;
-    cursor: pointer;
-    z-index: 1000;
-
-  }
-
-  .submenuh1 {
-    display: none;
-
-    font-family: 'Montserrat', sans-serif;
-    top: 100%;
-    left: 0;
-
-    background-color: rgba(8, 36, 101, 0.5);
-    /* 0.5 es el valor de transparencia (0 = totalmente transparente, 1 = totalmente opaco) */
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    /* Efecto de sombra */
-    z-index: 999;
-    width: 200px;
-    /* Ajusta el ancho del submenú según tus necesidades */
-    border: 0px solid transparent;
-    /* Borde transparente */
-
-
-  }
-
-
-
-  .submenu-visible {
-    display: block;
-  }
-
-
-  .submenuh1 li:hover {
-    background-color: #f5a425;
-    /* Color de fondo al pasar el ratón */
-
-
-
-  }
-
-  .barra {
-
-    width: 35px;
-    height: 3px;
-    background-color: white;
-    margin: 6px 0;
-    border-radius: 3px;
-    transition: 0.4s;
-
-  }
-
-  /* Estilos del menú vertical */
-  .menuver1 {
-    display: none;
-    /* Ocultar el menú por defecto */
-    position: static;
-    top: 0;
-    right: 0;
-    background-color: rgba(0, 0, 0, 0.5);
-    /* Fondo semi-transparente */
-    width: 200px;
-    /* Ancho del menú */
-    height: 100%;
-    padding: 20px;
-    box-sizing: border-box;
-    color: #f5a425;
-    /* Color de las letras */
-  }
-
-  .menuver1 ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  .menuver1 ul li {
-    margin-bottom: 10px;
-    position: relative;
-    /* Agregado */
-  }
-
-  .menuver1 ul li a {
-    color: #F4F4F0;
-    /* Color de los enlaces #fec913*/
-
-  }
-
-
-  /* Estilos del submenú hamburguesa */
-  .submenu-hamburguesa {
-    display: none;
-    /* Ocultar el submenú por defecto */
-    background-color: rgba(0, 0, 0, 0.5);
-    /* Fondo semi-transparente */
-    padding: 20px;
-    box-sizing: border-box;
-    color: yellow;
-    /* Color de las letras */
-  }
-
-  .submenu-hamburguesa ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  .submenu-hamburguesa ul li {
-    margin-bottom: 10px;
-    position: relative;
-    /* Agregado */
-  }
-
-
-
-
-
-
-
-  /* Mostrar el menú en dispositivos móviles */
-  @media only screen and (max-width: 600px) {
-    .menuver1 {
-      position: fixed;
-      width: 100%;
-      background-color: rgba(0, 0, 0, 0.5);
-      top: 0;
-      left: 0;
-      z-index: 999;
-    }
-
-    .submenu-hamburguesa {
-      position: top;
-      display: none;
-    }
-
-    .menuver1.mostrar {
-      display: block;
-    }
-
-
-
-
-    .barra:nth-child(1).cruz {
-      transform: rotate(-45deg) translate(-5px, 6px);
-    }
-
-    .barra:nth-child(2).cruz {
-      opacity: 0;
-    }
-
-    .barra:nth-child(3).cruz {
-      transform: rotate(45deg) translate(-5px, -6px);
-    }
-  }
-</style>
+<!-- CSS de la página de banda UEO -->
+<link rel="stylesheet" href="css/pages/bandaueo.css">
 
 
 <body>
@@ -305,24 +100,8 @@
             </ul>
           </div>
 
-          <script>
-            function mostrarMenu() {
-              var menu = document.getElementById("menuver1");
-              var barras = document.querySelectorAll(".barra");
-
-              menu.classList.toggle("mostrar");
-              barras.forEach(barra => {
-                barra.classList.toggle("cruz");
-              });
-            }
-
-            function mostrarSubmenu(event) {
-              event.preventDefault(); // Evitar que el enlace se siga al hacer clic
-              var submenu = event.target.nextElementSibling; // Obtener el submenu del elemento clicado
-              submenu.classList.toggle("submenu-visible"); // Alternar la visibilidad del submenu
-            }
-          </script>
-
+          <!--SCRIPT CREADO EN JS Menu.js-->
+          <script src="js/menu.js"></script>
 
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
@@ -517,42 +296,23 @@
 
 
   <!-- footer section -->
-  <section class="container-fluid footer_section">
-    <p>
-      Copyright &copy; 2024 Todos los derechos reservados. Unidad Educativa Otavalo</p>
-  </section>
+  <div id="footer-placeholder"></div>
   <!-- footer section -->
 
   <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
   <script type="text/javascript" src="js/bootstrap.js"></script>
 
-  <script>
-    // This example adds a marker to indicate the position of Bondi Beach in Sydney,
-    // Australia.
-    function initMap() {
-      var map = new google.maps.Map(document.getElementById('map'), {
-        zoom: 15,
-        center: {
-          lat: 0.238166,
-          lng: -78.257968
-        },
-      });
+  <!-- script para llamar al mapa -->
+  <script src="js/map.js"></script>
 
-      var image = 'images/maps-and-flags.png';
-      var beachMarker = new google.maps.Marker({
-        position: {
-          lat: 0.238166,
-          lng: -78.257968
-        },
-        map: map,
-        icon: image
-      });
-    }
-  </script>
   <!-- google map js -->
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA8eaHt9Dh5H57Zh0xVTqxVdBFCvFMqFjQ&callback=initMap">
+  <script src="">
   </script>
   <!-- end google map js -->
+
+  <!-- script para llamar al footer -->
+     <script src="js/layout.js"></script>
+     
 </body>
 
 </html>
