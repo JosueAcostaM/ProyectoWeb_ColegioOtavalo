@@ -40,6 +40,11 @@
 
 
 
+  <!-- Mapa: Leaflet + OpenStreetMap (gratis, sin clave) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="css/comun.css" />
+  <link rel="stylesheet" href="css/map.css" />
 </head>
 
 <!-- Nueva hoja de estilos que esta en page/index.css -->
@@ -52,7 +57,7 @@
 <body>
 
 
-  <nav class="navbar navbar-expand-lg navbar-light" style="background: #121b2f;">
+  <nav class="navbar navbar-expand-lg navbar-light barra-superior">
 
 
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="" aria-controls=""
@@ -68,26 +73,26 @@
         <li class="nav-item">
           <a class="nav-link" href="#"></a>
         </li>
-        <a class="navbar-brand " href="#" style="color: #E1E1E1;">UEO</a>
+        <a class="navbar-brand " href="#">UEO</a>
         <li class="nav-item">
           <a class="nav-link" href="#"></a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="https://ueotavalo.edu.ec/grados2026/moodle/" style="color: #E1E1E1;">EVA</a>
+          <a class="nav-link" href="https://ueotavalo.edu.ec/grados2026/moodle/">EVA</a>
 
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#" style="color: #E1E1E1;">MAIL</a>
+          <a class="nav-link" href="#">MAIL</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="https://ueotavalo.app.acasoft-next.com" style="color: #E1E1E1;">SISTEMA
+          <a class="nav-link" href="https://ueotavalo.app.acasoft-next.com">SISTEMA
             ACADÉMICO</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#" style="color: #E1E1E1;">DIRECTORIO</a>
+          <a class="nav-link" href="#">DIRECTORIO</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#" tabindex="-1" aria="true" style="color: #E1E1E1;">EX ALUMNOS</a>
+          <a class="nav-link" href="#" tabindex="-1" aria="true">EX ALUMNOS</a>
         </li>
       </ul>
     </div>
@@ -108,7 +113,7 @@
             </span>
           </a>
 
-          <div class="menu-hamburguesa" onclick="mostrarMenu()">
+          <div class="menu-hamburguesa">
             <div class="barra"></div>
             <div class="barra"></div>
             <div class="barra"></div>
@@ -117,7 +122,7 @@
           <div class="menuver1" id="menuver1">
             <ul>
               <li><a href="index.html">INICIO</a></li>
-              <li><a href="#" onclick="mostrarSubmenu(event)">QUIÉNES SOMOS</a>
+              <li><a href="#">QUIÉNES SOMOS</a>
                 <div class="submenuh1">
                   <ul>
                     <li><a href="estrategico.html">PROPÓSITO</a></li>
@@ -128,7 +133,7 @@
                   </ul>
                 </div>
               </li>
-              <li><a href="oferta.html" onclick="mostrarSubmenu(event)">OFERTA ACADÉMICA</a>
+              <li><a href="oferta.html">OFERTA ACADÉMICA</a>
                 <div class="submenuh1">
                   <ul>
                     <li><a href="inicial.html">INICIAL</a></li>
@@ -137,7 +142,7 @@
                     <li><a href="btecnico.html">BACHILLERATO TÉCNICO</a></li>
                   </ul>
                 </div>
-              <li><a href="#" onclick="mostrarSubmenu(event)">SERVICIOS</a>
+              <li><a href="#">SERVICIOS</a>
                 <div class="submenuh1">
                   <ul>
                     <li><a href="dece.html">DECE</a></li>
@@ -147,7 +152,7 @@
                     <li><a href="bandaueo.html">Banda UEO</a></li>
                   </ul>
                 </div>
-              <li><a href="#" onclick="mostrarSubmenu(event)"></a>
+              <li><a href="#"></a>
                 <div class="submenuh1">
                   <ul>
                   </ul>
@@ -235,7 +240,7 @@
           <img src="image/bn2.jpg">
           <div class="content">
             <p>Desarrollamos la</p>
-            <h2 style="color: #f5a425;">Creatividad</h2>
+            <h2>Creatividad</h2>
             <p class="mi-clase">
               Formando estudiantes activos protagonistas de su propio aprendizaje.
 
@@ -246,7 +251,7 @@
           <img src="image/bn1.jpg">
           <div class="content">
             <p>Trabajo</p>
-            <h2 style="color: #f5a425;">Cooperativo</h2>
+            <h2>Cooperativo</h2>
             <p class="mi-clase">Logrando un aprendizaje significativo, en beneficio de la sociedad.
             </p>
 
@@ -257,7 +262,7 @@
           <img src="image/bn3.jpg">
           <div class="content">
             <p>Formación</p>
-            <h2 style="color: #f5a425;">Integral </h2>
+            <h2>Integral </h2>
             <p class="mi-clase">
               Que responde al perfil de salida del bachiller ecuatoriano.
 
@@ -268,7 +273,7 @@
           <img src="image/bn4.jpg">
           <div class="content">
             <p>Desarrollo de</p>
-            <h2 style="color: #f5a425;">Habilidades</h2>
+            <h2>Habilidades</h2>
             <p class="mi-clase">
               Permitiéndoles incorporarse al campo laboral o continuar con sus estudios superiores.
 
@@ -279,7 +284,7 @@
           <img src="image/bn5.jpg">
           <div class="content">
             <p>Desarrollo de</p>
-            <h2 style="color: #f5a425;">Destrezas</h2>
+            <h2>Destrezas</h2>
             <p class="mi-clase">
               Permitiéndoles incorporarse al campo laboral o continuar con sus estudios superiores.
             </p>
@@ -403,18 +408,17 @@
 
         <!-- Sección con línea animada inferior -->
         <!-- Sección con líneas animadas arriba y abajo -->
-        <div style="padding:30px; border-radius:10px; margin-bottom:20px; position:relative;">
+        <div class="aniversario">
 
           <!-- Línea superior animada -->
           <div class="linea-animada-superior"></div>
 
           <!-- Títulos -->
-          <h2 class="main-heading" style="text-align:center; color:#f5a425; font-weight:bold; margin:0;"> 82° Octogésimo
+          <h2 class="main-heading aniversario-titulo"> 82° Octogésimo
             Segundo Aniversario
 
           </h2>
-          <h2 class="main-heading"
-            style="text-align:center; color:#f5a425; font-weight:bold; animation: subirBajar 2s infinite; margin:10px 0 20px 0;">
+          <h2 class="main-heading aniversario-subtitulo">
 
           </h2>
 
@@ -430,7 +434,7 @@
 
           <!-- Imagen -->
           <div class="about_img-box">
-            <img src="images/UEO82.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+            <img src="images/UEO82.jpg" alt="" class="img-fluid w-100 img-redondeada">
           </div>
 
           <!-- Línea inferior animada -->
@@ -469,7 +473,7 @@
 
         </p>
         <div class="about_img-box ">
-          <img src="images/cno1.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+          <img src="images/cno1.jpg" alt="" class="img-fluid w-100 img-redondeada">
         </div>
         <div class="d-flex justify-content-center mt-5">
           <a href="historia.html" class="call_to-btn  ">
@@ -531,14 +535,14 @@
         <br>
         <br>
         <div class="container">
-          <h2 class="main-heading" style="margin-bottom: 10px;">MSc. Saulo Molina Bohórquez - Rector </h2>
+          <h2 class="main-heading titulo-rector">MSc. Saulo Molina Bohórquez - Rector </h2>
           <br>
 
           <div class="card">
             <div class="card-body">
               <div class="d-flex flex-wrap align-items-center">
                 <div class="image-container">
-                  <img src="images/Sr.Rector.png" alt="Descripción de la imagen" style="border-radius: 10px;">
+                  <img class="img-redondeada-10" src="images/Sr.Rector.png" alt="Descripción de la imagen">
                 </div>
                 <div class="text-container">
                   <p class="text-justify">Querida comunidad educativa de la Unidad Educativa “Otavalo”:
@@ -639,10 +643,10 @@
     <section class="admission_section ">
       <div class="container-fluid position-relative">
         <div class="row h-100">
-          <div id="map" class="h-100 w-100 ">
+          <div id="map">
           </div>
           <div class="container">
-            <div class="admission_container position-absolute">
+            <div class="admission_container">
               <div class="admission_img-box">
                 <img src="images/kidss1.jpg" alt="">
               </div>
@@ -693,13 +697,10 @@
     <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
     <script type="text/javascript" src="js/bootstrap.js"></script>
 
-    <!-- script para llamar al mapa -->
+    <!-- Mapa: Leaflet + OpenStreetMap (gratis, sin clave) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <script src="js/map.js"></script>
-
-    <!-- google map js -->
-    <script src="">
-    </script>
-    <!-- end google map js -->
 
     <!-- script para llamar al footer -->
      <script src="js/layout.js"></script>
