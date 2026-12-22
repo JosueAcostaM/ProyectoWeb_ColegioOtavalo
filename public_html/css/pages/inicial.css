@@ -204,3 +204,12 @@
         transform: rotate(45deg) translate(-5px, -6px);
     }
 }
+
+/* ===== Estilos que antes estaban como style="" en inicial.html ===== */
+
+/* Fotos de las docentes de Inicial */
+.card .img-galeria {
+  border-radius: 5px;
+  width: 220px;
+  height: 220px;
+}

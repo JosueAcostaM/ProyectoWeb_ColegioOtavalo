@@ -36,6 +36,11 @@
   <link rel="stylesheet" href="css/css-circular-prog-bar.css">
 
 
+  <!-- Mapa: Leaflet + OpenStreetMap (gratis, sin clave) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="css/comun.css" />
+  <link rel="stylesheet" href="css/map.css" />
 </head>
 
 <!-- CSS de la página de bachillerato tecnico -->
@@ -55,7 +60,7 @@
           </a>
 
 
-          <div class="menu-hamburguesa" onclick="mostrarMenu()">
+          <div class="menu-hamburguesa">
             <div class="barra"></div>
             <div class="barra"></div>
             <div class="barra"></div>
@@ -64,7 +69,7 @@
           <div class="menuver1" id="menuver1">
             <ul>
               <li><a href="index.html">INICIO</a></li>
-              <li><a href="#" onclick="mostrarSubmenu(event)">QUIÉNES SOMOS</a>
+              <li><a href="#">QUIÉNES SOMOS</a>
                 <div class="submenuh1">
                   <ul>
                     <li><a href="promisional.html">Propósito</a></li>
@@ -75,7 +80,7 @@
                   </ul>
                 </div>
               </li>
-              <li><a href="#" onclick="mostrarSubmenu(event)">OEFERTA ACADÉMICA</a>
+              <li><a href="#">OEFERTA ACADÉMICA</a>
                 <div class="submenuh1">
                   <ul>
                     <li><a href="inicial.html">Educación Inicial</a></li>
@@ -84,7 +89,7 @@
                     <li><a href="btecnico.html">Bachillerato Técnico</a></li>
                   </ul>
                 </div>
-              <li><a href="#" onclick="mostrarSubmenu(event)">SERVICIOS</a>
+              <li><a href="#">SERVICIOS</a>
                 <div class="submenuh1">
                   <ul>
                     <li><a href="dece.html">DECE</a></li>
@@ -94,7 +99,7 @@
                     <li><a href="bandaueo.html">Banda UEO</a></li>
                   </ul>
                 </div>
-              <li><a href="#" onclick="mostrarSubmenu(event)"></a>
+              <li><a href="#"></a>
                 <div class="submenuh1">
 
                 </div>
@@ -211,7 +216,7 @@
       <p class="text-justify"></p>
       <p class="text-center">&nbsp;</p>
       <div class="about_img-box ">
-        <img src="images/bte.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+        <img src="images/bte.jpg" alt="" class="img-fluid w-100 img-redondeada">
       </div>
       <div class="d-flex justify-content-center mt-5">
 
@@ -245,7 +250,7 @@
 
       <p class="text-center">&nbsp;</p>
       <div class="about_img-box ">
-        <img src="images/btm1.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+        <img src="images/btm1.jpg" alt="" class="img-fluid w-100 img-redondeada">
       </div>
 
   </section>
@@ -277,7 +282,7 @@
 
       <p class="text-center">&nbsp;</p>
       <div class="about_img-box ">
-        <img src="images/bte.jpg" alt="" class="img-fluid w-100" style="border-radius: 5px;">
+        <img src="images/bte.jpg" alt="" class="img-fluid w-100 img-redondeada">
       </div>
       <div class="d-flex justify-content-center mt-5">
 
@@ -293,10 +298,10 @@
   <section class="admission_section ">
     <div class="container-fluid position-relative">
       <div class="row h-100">
-        <div id="map" class="h-100 w-100 ">
+        <div id="map">
         </div>
         <div class="container">
-          <div class="admission_container position-absolute">
+          <div class="admission_container">
             <div class="admission_img-box">
               <img src="images/kidss1.jpg" alt="">
             </div>
@@ -354,13 +359,10 @@
   <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
   <script type="text/javascript" src="js/bootstrap.js"></script>
 
-  <!-- script para llamar al mapa -->
+  <!-- Mapa: Leaflet + OpenStreetMap (gratis, sin clave) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="js/map.js"></script>
-
-  <!-- google map js -->
-  <script src="">
-  </script>
-  <!-- end google map js -->
 
   <!-- script para llamar al footer -->
   <script src="js/layout.js"></script>

@@ -199,3 +199,53 @@
       transform: rotate(45deg) translate(-5px, -6px);
     }
   }
+
+/* ===== Estilos que antes estaban como style="" en index.html ===== */
+
+/* Barra superior (UEO, EVA, MAIL, SISTEMA ACADÉMICO...) */
+.barra-superior {
+  background: #121b2f;
+}
+
+.barra-superior .navbar-brand,
+.barra-superior .navbar-brand:hover,
+.barra-superior .navbar-brand:focus,
+.barra-superior .navbar-nav .nav-link,
+.barra-superior .navbar-nav .nav-link:hover,
+.barra-superior .navbar-nav .nav-link:focus {
+  color: #E1E1E1;
+}
+
+/* Títulos del slider principal (Creatividad, Cooperativo...) */
+.slider .list .item .content h2 {
+  color: #f5a425;
+}
+
+/* Bloque del aniversario */
+.aniversario {
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.aniversario .aniversario-titulo,
+.aniversario .aniversario-subtitulo {
+  text-align: center;
+  color: #f5a425;
+  font-weight: bold;
+}
+
+.aniversario .aniversario-titulo {
+  margin: 0;
+}
+
+.aniversario .aniversario-subtitulo {
+  animation: subirBajar 2s infinite;
+  margin: 10px 0 20px 0;
+}
+
+/* Título del Rector */
+.main-heading.titulo-rector {
+  margin-bottom: 10px;
+}
